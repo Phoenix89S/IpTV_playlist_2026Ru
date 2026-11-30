@@ -33,7 +33,6 @@
 /hls/DVB-T2/CH_RUSSIAK_6.m3u8
 /hls/DVB-T2/CH_RUSSIAK_7.m3u8
 /hls/DVB-T2/CH_RUSSIA24.m3u8
-/hls/DVB-T2/CH_RUSSIA24_2.m3u8
 /hls/DVB-T2/CH_KARUSEL-1.m3u8
 /hls/DVB-T2/CH_KARUSEL.m3u8
 /hls/DVB-T2/CH_KARUSEL_2.m3u8
@@ -222,7 +221,6 @@
 /hls/zabava/region/NAO/CH_SEVER.m3u8
 /hls/zabava/region/NN/CH_VOLGA.m3u8
 /hls/zabava/region/NN/CH_VOLGA24HD720.m3u8
-/hls/zabava/region/NN/CH_NNTVHD720.m3u8
 /hls/zabava/region/NN/CH_DZERZHINSKHD.m3u8
 /hls/zabava/region/NTAG/CH_TAGILTV.m3u8
 /hls/zabava/region/NVKZ/CH_DESYATKA.m3u8
@@ -232,15 +230,7 @@
 /hls/zabava/region/NSK/CH_NSK49CHANNELHD.m3u8
 /hls/zabava/region/NSK/CH_8CHANNEL.m3u8
 /hls/zabava/region/NBK/CH_YAMREG.m3u8
-/hls/zabava/region/NBK/CH_MIGTVHD.m3u8
-/hls/zabava/region/NBK/CH_IMPULSHD.m3u8
-/hls/zabava/region/NBK/CH_MURAVLENKO24HD.m3u8
-/hls/zabava/region/NBK/CH_YAMAL1HD.m3u8
-/hls/zabava/region/NBK/CH_VEKTOR24_GUBK.m3u8
-/hls/zabava/region/NBK/CH_VESTN_NADHD.m3u8
-/hls/zabava/region/NBK/CH_LUTCHHD.m3u8
 /hls/zabava/region/OMSK/CH_12CHANNELHD.m3u8
-/hls/zabava/region/OMSK/CH_1GORODSKOY.m3u8
 /hls/zabava/region/OMSK/CH_PRODVIZHENIEHD.m3u8
 /hls/zabava/region/OMSK/CH_OMSKTVHD.m3u8
 /hls/zabava/region/ORL/CH_1OBLASTNOY.m3u8
@@ -253,7 +243,6 @@
 /hls/zabava/region/PERM/CH_RIFEY.m3u8
 /hls/zabava/region/PERM/CH_VERHTV_BRZKI.m3u8
 /hls/zabava/region/PERM/CH_SVOETV_BRZKI.m3u8
-/hls/zabava/region/PERM/CH_LTKHD_LSVA.m3u8
 /hls/zabava/region/PERM/CH_SOYUZ_CHUS.m3u8
 /hls/zabava/region/PZAV/CH_SAMPOTV.m3u8
 /hls/zabava/region/RD/CH_1ROSTOVSKIYHD.m3u8
@@ -273,7 +262,7 @@
 /hls/zabava/region/SAMARA/CH_GUBERNIA.m3u8
 /hls/zabava/region/SAMARA/CH_SAMARAGISHD.m3u8
 /hls/zabava/region/SPB/CH_LENTV24.m3u8
-/hls/zabava/region/SPB/CH_SPB.m3u8
+/hls/zabava/region/SPB/CH_SPBHD.m3u8
 /hls/zabava/region/SPB/CH_78CHANNELHD.m3u8
 /hls/zabava/region/SRNK/CH_10CHANNEL.m3u8
 /hls/zabava/region/SRNK/CH_NTM.m3u8
@@ -313,7 +302,6 @@
 /hls/zabava/region/UUDE/CH_ARIGUSHD.m3u8
 /hls/zabava/region/UUDE/CH_BURYAADHD.m3u8
 /hls/zabava/region/UL/CH_REP73.m3u8
-/hls/zabava/region/UL/CH_ULPRAVDAHD.m3u8
 /hls/zabava/region/UFA/CH_BASHKORTOSTAN24HD720.m3u8
 /hls/zabava/region/UFA/CH_MATURTVHD.m3u8
 /hls/zabava/region/UFA/CH_TAMYRTV.m3u8
@@ -334,6 +322,7 @@
 /hls/zabava/region/CHEL/CH_VOSTEXPRESSHD.m3u8
 /hls/zabava/region/CHEL/CH_OTVHD.m3u8
 /hls/zabava/region/CHERKS/CH_ARKHIZ24HD.m3u8
+/hls/zabava/region/CHERKS/CH_ARKHIZ24_LIGHTHD.m3u8
 /hls/zabava/region/CHITA/CH_RTKZABHD.m3u8
 /hls/zabava/region/DV_YKT/CH_NVCHD.m3u8
 /hls/zabava/region/DV_YKT/CH_YAKT24.m3u8
