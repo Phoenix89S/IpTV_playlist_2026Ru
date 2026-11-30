@@ -103,10 +103,10 @@
       ],
       "icon_alias": "",
       "cdn_candidates": [
-        "1plus1-int",
-        "11_international",
+        "11international",
         "11-international",
-        "11international"
+        "11_international",
+        "1plus1-int"
       ],
       "year": 2016,
       "confidence": 0.99
@@ -184,8 +184,8 @@
       ],
       "icon_alias": "",
       "cdn_candidates": [
-        "2plus2",
-        "22"
+        "22",
+        "2plus2"
       ],
       "year": 2016,
       "confidence": 0.99
@@ -250,8 +250,8 @@
       ],
       "icon_alias": "",
       "cdn_candidates": [
-        "360-tunebox",
-        "360tunebox"
+        "360tunebox",
+        "360-tunebox"
       ],
       "year": 2016,
       "confidence": 0.99
@@ -524,9 +524,9 @@
       ],
       "icon_alias": "",
       "cdn_candidates": [
+        "adultchannel",
         "adult-channel",
-        "adult_channel",
-        "adultchannel"
+        "adult_channel"
       ],
       "year": 2016,
       "confidence": 0.99
@@ -552,9 +552,9 @@
       ],
       "icon_alias": "",
       "cdn_candidates": [
+        "ajara_tv",
         "ajara-tv",
-        "ajaratv",
-        "ajara_tv"
+        "ajaratv"
       ],
       "year": 2016,
       "confidence": 0.99
@@ -569,8 +569,8 @@
       "cdn_candidates": [
         "al-jazeera-international",
         "al_jazeera_international",
-        "aljazeerainternational",
-        "al-jazeera-int"
+        "al-jazeera-int",
+        "aljazeerainternational"
       ],
       "year": 2016,
       "confidence": 0.99
@@ -609,9 +609,9 @@
       ],
       "icon_alias": "",
       "cdn_candidates": [
+        "amedia_hit",
         "amediahit",
-        "amedia-hit",
-        "amedia_hit"
+        "amedia-hit"
       ],
       "year": 2016,
       "confidence": 0.99
@@ -625,8 +625,8 @@
       "icon_alias": "",
       "cdn_candidates": [
         "amediapremiumhd",
-        "amedia-premium-hd",
-        "amedia_premium_hd"
+        "amedia_premium_hd",
+        "amedia-premium-hd"
       ],
       "year": 2016,
       "confidence": 0.99
@@ -639,9 +639,9 @@
       ],
       "icon_alias": "",
       "cdn_candidates": [
-        "amedia1",
+        "amedia_1",
         "amedia-1",
-        "amedia_1"
+        "amedia1"
       ],
       "year": 2016,
       "confidence": 0.99
@@ -654,8 +654,8 @@
       ],
       "icon_alias": "",
       "cdn_candidates": [
-        "amedia-2",
         "amedia2",
+        "amedia-2",
         "amedia_2"
       ],
       "year": 2016,
@@ -695,9 +695,9 @@
       ],
       "icon_alias": "",
       "cdn_candidates": [
-        "animal_family_hd",
         "animalfamilyhd",
-        "animal-family-hd"
+        "animal-family-hd",
+        "animal_family_hd"
       ],
       "year": 2016,
       "confidence": 0.99
@@ -710,9 +710,9 @@
       ],
       "icon_alias": "",
       "cdn_candidates": [
+        "animal-planet-europe",
         "animalplaneteurope",
         "animal_planet_europe",
-        "animal-planet-europe",
         "animal-planet-eu"
       ],
       "year": 2016,
@@ -726,9 +726,9 @@
       ],
       "icon_alias": "",
       "cdn_candidates": [
-        "animal_planet_hd",
+        "animal-planet-hd",
         "animalplanethd",
-        "animal-planet-hd"
+        "animal_planet_hd"
       ],
       "year": 2016,
       "confidence": 0.99
@@ -741,8 +741,8 @@
       ],
       "icon_alias": "",
       "cdn_candidates": [
-        "animal-planet",
         "animal_planet",
+        "animal-planet",
         "animal-planet-ru",
         "animalplanet"
       ],
@@ -796,9 +796,9 @@
       ],
       "icon_alias": "",
       "cdn_candidates": [
+        "arte-hd",
         "artehd",
-        "arte_hd",
-        "arte-hd"
+        "arte_hd"
       ],
       "year": 2016,
       "confidence": 0.99
@@ -890,9 +890,9 @@
       ],
       "icon_alias": "",
       "cdn_candidates": [
+        "baby_tv",
         "baby-tv",
-        "babytv",
-        "baby_tv"
+        "babytv"
       ],
       "year": 2016,
       "confidence": 0.99
@@ -931,9 +931,9 @@
       ],
       "icon_alias": "",
       "cdn_candidates": [
-        "bbc-entertainment",
+        "bbcentertainment",
         "bbc_entertainment",
-        "bbcentertainment"
+        "bbc-entertainment"
       ],
       "year": 2016,
       "confidence": 0.99
@@ -947,8 +947,8 @@
       "icon_alias": "",
       "cdn_candidates": [
         "bbcworld",
-        "bbc-world",
-        "bbc_world"
+        "bbc_world",
+        "bbc-world"
       ],
       "year": 2016,
       "confidence": 0.99
@@ -961,9 +961,9 @@
       ],
       "icon_alias": "",
       "cdn_candidates": [
+        "bbcworldnews",
         "bbc-world-news",
-        "bbc_world_news",
-        "bbcworldnews"
+        "bbc_world_news"
       ],
       "year": 2016,
       "confidence": 0.99
@@ -1119,9 +1119,9 @@
       ],
       "icon_alias": "",
       "cdn_candidates": [
+        "bluehustler",
         "blue-hustler",
-        "blue_hustler",
-        "bluehustler"
+        "blue_hustler"
       ],
       "year": 2016,
       "confidence": 0.99
@@ -1160,9 +1160,9 @@
       ],
       "icon_alias": "",
       "cdn_candidates": [
+        "bollywoodhd",
         "bollywood_hd",
-        "bollywood-hd",
-        "bollywoodhd"
+        "bollywood-hd"
       ],
       "year": 2016,
       "confidence": 0.99
@@ -1201,9 +1201,9 @@
       ],
       "icon_alias": "",
       "cdn_candidates": [
-        "boutique_tv",
         "boutiquetv",
-        "boutique-tv"
+        "boutique-tv",
+        "boutique_tv"
       ],
       "year": 2016,
       "confidence": 0.99
@@ -1285,9 +1285,9 @@
       ],
       "icon_alias": "",
       "cdn_candidates": [
-        "bridge_hd",
         "bridge-hd",
-        "bridgehd"
+        "bridgehd",
+        "bridge_hd"
       ],
       "year": 2016,
       "confidence": 0.99
@@ -1380,9 +1380,9 @@
       ],
       "icon_alias": "",
       "cdn_candidates": [
-        "c-music-tv",
+        "cmusictv",
         "c_music_tv",
-        "cmusictv"
+        "c-music-tv"
       ],
       "year": 2016,
       "confidence": 0.99
@@ -1409,9 +1409,9 @@
       "icon_alias": "",
       "cdn_candidates": [
         "candy3dhd",
-        "candy-3d-hd",
+        "candy_3d_hd",
         "candy-3dhd",
-        "candy_3d_hd"
+        "candy-3d-hd"
       ],
       "year": 2016,
       "confidence": 0.99
@@ -1437,8 +1437,8 @@
       ],
       "icon_alias": "",
       "cdn_candidates": [
-        "cartoonnetwork",
         "cartoon-network",
+        "cartoonnetwork",
         "cartoon_network"
       ],
       "year": 2016,
@@ -1452,9 +1452,9 @@
       ],
       "icon_alias": "",
       "cdn_candidates": [
-        "cbs_drama",
+        "cbs-drama",
         "cbsdrama",
-        "cbs-drama"
+        "cbs_drama"
       ],
       "year": 2016,
       "confidence": 0.99
@@ -1467,9 +1467,9 @@
       ],
       "icon_alias": "",
       "cdn_candidates": [
+        "cbs-reality",
         "cbs_reality",
-        "cbsreality",
-        "cbs-reality"
+        "cbsreality"
       ],
       "year": 2016,
       "confidence": 0.99
@@ -1495,8 +1495,8 @@
       ],
       "icon_alias": "",
       "cdn_candidates": [
-        "cctv_news",
         "cctvnews",
+        "cctv_news",
         "cctv-news"
       ],
       "year": 2016,
@@ -1653,8 +1653,8 @@
       ],
       "icon_alias": "",
       "cdn_candidates": [
-        "cine",
-        "cine-plus"
+        "cine-plus",
+        "cine"
       ],
       "year": 2016,
       "confidence": 0.99
@@ -1669,8 +1669,8 @@
       "cdn_candidates": [
         "cinehd",
         "cine_hd",
-        "cine-plus-hd",
-        "cine-hd"
+        "cine-hd",
+        "cine-plus-hd"
       ],
       "year": 2016,
       "confidence": 0.99
@@ -1685,8 +1685,8 @@
       "cdn_candidates": [
         "cinehithd",
         "cine-hit-hd",
-        "cine-plus-hit-hd",
-        "cine_hit_hd"
+        "cine_hit_hd",
+        "cine-plus-hit-hd"
       ],
       "year": 2016,
       "confidence": 0.99
@@ -1715,10 +1715,10 @@
       ],
       "icon_alias": "",
       "cdn_candidates": [
-        "cine-kids-hd",
         "cine-plus-kids-hd",
-        "cinekidshd",
-        "cine_kids_hd"
+        "cine_kids_hd",
+        "cine-kids-hd",
+        "cinekidshd"
       ],
       "year": 2016,
       "confidence": 0.99
@@ -1731,10 +1731,10 @@
       ],
       "icon_alias": "",
       "cdn_candidates": [
-        "cine-plus-ledend",
         "cine-legend",
-        "cinelegend",
-        "cine_legend"
+        "cine_legend",
+        "cine-plus-ledend",
+        "cinelegend"
       ],
       "year": 2016,
       "confidence": 0.99
@@ -1747,10 +1747,10 @@
       ],
       "icon_alias": "",
       "cdn_candidates": [
-        "cinemix",
-        "cine-mix",
+        "cine_mix",
         "cine-plus-mix",
-        "cine_mix"
+        "cine-mix",
+        "cinemix"
       ],
       "year": 2016,
       "confidence": 0.99
@@ -1790,8 +1790,8 @@
       "icon_alias": "",
       "cdn_candidates": [
         "cnbceurope",
-        "cnbc-europe",
-        "cnbc_europe"
+        "cnbc_europe",
+        "cnbc-europe"
       ],
       "year": 2016,
       "confidence": 0.99
@@ -1857,8 +1857,8 @@
       "icon_alias": "",
       "cdn_candidates": [
         "davinci",
-        "da_vinci",
-        "da-vinci"
+        "da-vinci",
+        "da_vinci"
       ],
       "year": 2016,
       "confidence": 0.99
@@ -1872,8 +1872,8 @@
       "icon_alias": "",
       "cdn_candidates": [
         "da-vinci-learning-eu",
-        "davincilearningeurope",
         "da-vinci-learning-europe",
+        "davincilearningeurope",
         "da_vinci_learning_europe"
       ],
       "year": 2016,
@@ -1926,9 +1926,9 @@
       ],
       "icon_alias": "",
       "cdn_candidates": [
-        "dangetv",
+        "dange_tv",
         "dange-tv",
-        "dange_tv"
+        "dangetv"
       ],
       "year": 2016,
       "confidence": 0.99
@@ -2032,9 +2032,9 @@
       ],
       "icon_alias": "",
       "cdn_candidates": [
-        "discovery_channel",
+        "discovery-channel",
         "discoverychannel",
-        "discovery-channel"
+        "discovery_channel"
       ],
       "year": 2016,
       "confidence": 0.99
@@ -2060,9 +2060,9 @@
       ],
       "icon_alias": "",
       "cdn_candidates": [
-        "discovery-channel-hd",
+        "discovery_channel_hd",
         "discoverychannelhd",
-        "discovery_channel_hd"
+        "discovery-channel-hd"
       ],
       "year": 2016,
       "confidence": 0.99
@@ -2089,8 +2089,8 @@
       "icon_alias": "",
       "cdn_candidates": [
         "discovery-hd-showcase",
-        "discoveryhdshowcase",
-        "discovery_hd_showcase"
+        "discovery_hd_showcase",
+        "discoveryhdshowcase"
       ],
       "year": 2016,
       "confidence": 0.99
@@ -2129,8 +2129,8 @@
       ],
       "icon_alias": "",
       "cdn_candidates": [
-        "discoveryscience",
         "discovery-science",
+        "discoveryscience",
         "discovery_science"
       ],
       "year": 2016,
@@ -2144,9 +2144,9 @@
       ],
       "icon_alias": "",
       "cdn_candidates": [
-        "discovery-science-hd",
+        "discovery_science_hd",
         "discoverysciencehd",
-        "discovery_science_hd"
+        "discovery-science-hd"
       ],
       "year": 2016,
       "confidence": 0.99
@@ -2211,9 +2211,9 @@
       ],
       "icon_alias": "",
       "cdn_candidates": [
-        "docuboxhd",
+        "docubox_hd",
         "docubox-hd",
-        "docubox_hd"
+        "docuboxhd"
       ],
       "year": 2016,
       "confidence": 0.99
@@ -2577,10 +2577,10 @@
       ],
       "icon_alias": "",
       "cdn_candidates": [
-        "english_club_tv_hd",
         "englishclubtvhd",
-        "english-club-hd",
-        "english-club-tv-hd"
+        "english-club-tv-hd",
+        "english_club_tv_hd",
+        "english-club-hd"
       ],
       "year": 2016,
       "confidence": 0.99
@@ -2754,8 +2754,8 @@
       "icon_alias": "",
       "cdn_candidates": [
         "eureka-hd",
-        "eurekahd",
-        "eureka_hd"
+        "eureka_hd",
+        "eurekahd"
       ],
       "year": 2016,
       "confidence": 0.99
@@ -2796,9 +2796,9 @@
       ],
       "icon_alias": "",
       "cdn_candidates": [
-        "eurosportnews",
         "eurosport-news",
-        "eurosport_news"
+        "eurosport_news",
+        "eurosportnews"
       ],
       "year": 2016,
       "confidence": 0.99
@@ -2812,8 +2812,8 @@
       "icon_alias": "",
       "cdn_candidates": [
         "eurosport1",
-        "eurosport_1",
-        "eurosport-1"
+        "eurosport-1",
+        "eurosport_1"
       ],
       "year": 2016,
       "confidence": 0.99
@@ -2827,9 +2827,9 @@
       "icon_alias": "",
       "cdn_candidates": [
         "eurosport1-hd",
-        "eurosport1hd",
+        "eurosport-1-hd",
         "eurosport_1_hd",
-        "eurosport-1-hd"
+        "eurosport1hd"
       ],
       "year": 2016,
       "confidence": 0.99
@@ -2855,9 +2855,9 @@
       ],
       "icon_alias": "",
       "cdn_candidates": [
-        "eurosport-2",
         "eurosport2",
-        "eurosport_2"
+        "eurosport_2",
+        "eurosport-2"
       ],
       "year": 2016,
       "confidence": 0.99
@@ -2870,10 +2870,10 @@
       ],
       "icon_alias": "",
       "cdn_candidates": [
-        "eurosport2-hd",
         "eurosport-2-hd",
-        "eurosport_2_hd",
-        "eurosport2hd"
+        "eurosport2-hd",
+        "eurosport2hd",
+        "eurosport_2_hd"
       ],
       "year": 2016,
       "confidence": 0.99
@@ -2886,10 +2886,10 @@
       ],
       "icon_alias": "",
       "cdn_candidates": [
-        "eurosport-2-north-east",
-        "eurosport2-northeast",
         "eurosport2northeast",
-        "eurosport_2_northeast"
+        "eurosport_2_northeast",
+        "eurosport2-northeast",
+        "eurosport-2-north-east"
       ],
       "year": 2016,
       "confidence": 0.99
@@ -2902,10 +2902,10 @@
       ],
       "icon_alias": "",
       "cdn_candidates": [
-        "eurosport_2_northeast_hd",
         "eurosport2northeasthd",
+        "eurosport2-northeast-hd",
         "eurosport-2-north-east-hd",
-        "eurosport2-northeast-hd"
+        "eurosport_2_northeast_hd"
       ],
       "year": 2016,
       "confidence": 0.99
@@ -2957,9 +2957,9 @@
       ],
       "icon_alias": "",
       "cdn_candidates": [
+        "extremesports",
         "extreme_sports",
-        "extreme-sports",
-        "extremesports"
+        "extreme-sports"
       ],
       "year": 2016,
       "confidence": 0.99
@@ -2972,9 +2972,9 @@
       ],
       "icon_alias": "",
       "cdn_candidates": [
+        "fashion-one",
         "fashionone",
-        "fashion_one",
-        "fashion-one"
+        "fashion_one"
       ],
       "year": 2016,
       "confidence": 0.99
@@ -2987,9 +2987,9 @@
       ],
       "icon_alias": "",
       "cdn_candidates": [
-        "fashionone4k",
         "fashion-one-4k",
-        "fashion_one_4k"
+        "fashion_one_4k",
+        "fashionone4k"
       ],
       "year": 2016,
       "confidence": 0.99
@@ -3002,9 +3002,9 @@
       ],
       "icon_alias": "",
       "cdn_candidates": [
-        "fashiononehd",
         "fashion-one-hd",
-        "fashion_one_hd"
+        "fashion_one_hd",
+        "fashiononehd"
       ],
       "year": 2016,
       "confidence": 0.99
@@ -3017,10 +3017,10 @@
       ],
       "icon_alias": "",
       "cdn_candidates": [
-        "fashiontveurope",
         "fashion-tv-eu",
-        "fashion_tv_europe",
-        "fashion-tv-europe"
+        "fashiontveurope",
+        "fashion-tv-europe",
+        "fashion_tv_europe"
       ],
       "year": 2016,
       "confidence": 0.99
@@ -3033,9 +3033,9 @@
       ],
       "icon_alias": "",
       "cdn_candidates": [
-        "fashion-tv-hd",
         "fashiontvhd",
-        "fashion_tv_hd"
+        "fashion_tv_hd",
+        "fashion-tv-hd"
       ],
       "year": 2016,
       "confidence": 0.99
@@ -3061,9 +3061,9 @@
       ],
       "icon_alias": "",
       "cdn_candidates": [
-        "fashionbox_hd",
+        "fashionbox-hd",
         "fashionboxhd",
-        "fashionbox-hd"
+        "fashionbox_hd"
       ],
       "year": 2016,
       "confidence": 0.99
@@ -3116,8 +3116,8 @@
       "icon_alias": "",
       "cdn_candidates": [
         "fightboxhd",
-        "fightbox-hd",
-        "fightbox_hd"
+        "fightbox_hd",
+        "fightbox-hd"
       ],
       "year": 2016,
       "confidence": 0.99
@@ -3131,8 +3131,8 @@
       "icon_alias": "",
       "cdn_candidates": [
         "filmboxarthouse",
-        "filmbox-arthouse",
-        "filmbox_arthouse"
+        "filmbox_arthouse",
+        "filmbox-arthouse"
       ],
       "year": 2016,
       "confidence": 0.99
@@ -3145,10 +3145,10 @@
       ],
       "icon_alias": "",
       "cdn_candidates": [
-        "filmbox-ru",
         "filmbox-russia",
+        "filmbox_russia",
         "filmboxrussia",
-        "filmbox_russia"
+        "filmbox-ru"
       ],
       "year": 2016,
       "confidence": 0.99
@@ -3187,8 +3187,8 @@
       ],
       "icon_alias": "",
       "cdn_candidates": [
-        "filmzone-plus",
-        "filmzone"
+        "filmzone",
+        "filmzone-plus"
       ],
       "year": 2016,
       "confidence": 0.99
@@ -3201,9 +3201,9 @@
       ],
       "icon_alias": "",
       "cdn_candidates": [
+        "fineliving",
         "fine-living",
-        "fine_living",
-        "fineliving"
+        "fine_living"
       ],
       "year": 2016,
       "confidence": 0.99
@@ -3216,9 +3216,9 @@
       ],
       "icon_alias": "",
       "cdn_candidates": [
+        "fine_living_hd",
         "finelivinghd",
-        "fine-living-hd",
-        "fine_living_hd"
+        "fine-living-hd"
       ],
       "year": 2016,
       "confidence": 0.99
@@ -3231,9 +3231,9 @@
       ],
       "icon_alias": "",
       "cdn_candidates": [
-        "finelivingnetwork",
         "fine_living_network",
-        "fine-living-network"
+        "fine-living-network",
+        "finelivingnetwork"
       ],
       "year": 2016,
       "confidence": 0.99
@@ -3246,8 +3246,8 @@
       ],
       "icon_alias": "",
       "cdn_candidates": [
-        "food-network",
         "foodnetwork",
+        "food-network",
         "food_network"
       ],
       "year": 2016,
@@ -3262,8 +3262,8 @@
       "icon_alias": "",
       "cdn_candidates": [
         "food_network_hd",
-        "food-network-hd",
-        "foodnetworkhd"
+        "foodnetworkhd",
+        "food-network-hd"
       ],
       "year": 2016,
       "confidence": 0.99
@@ -3354,9 +3354,9 @@
       ],
       "icon_alias": "",
       "cdn_candidates": [
+        "foxhd",
         "fox_hd",
-        "fox-hd",
-        "foxhd"
+        "fox-hd"
       ],
       "year": 2016,
       "confidence": 0.99
@@ -3369,9 +3369,9 @@
       ],
       "icon_alias": "",
       "cdn_candidates": [
+        "fox-life",
         "foxlife",
-        "fox_life",
-        "fox-life"
+        "fox_life"
       ],
       "year": 2016,
       "confidence": 0.99
@@ -3384,10 +3384,10 @@
       ],
       "icon_alias": "",
       "cdn_candidates": [
-        "fox_life_hd",
         "fox-life-hd",
-        "foxlifehd",
-        "foxlife-hd"
+        "foxlife-hd",
+        "fox_life_hd",
+        "foxlifehd"
       ],
       "year": 2016,
       "confidence": 0.99
@@ -3400,10 +3400,10 @@
       ],
       "icon_alias": "",
       "cdn_candidates": [
-        "france24english",
         "france_24_english",
         "france24-en",
-        "france-24-english"
+        "france-24-english",
+        "france24english"
       ],
       "year": 2016,
       "confidence": 0.99
@@ -3416,10 +3416,10 @@
       ],
       "icon_alias": "",
       "cdn_candidates": [
-        "france24francais",
-        "france-24-francais",
+        "france_24_francais",
         "france24-fr",
-        "france_24_francais"
+        "france-24-francais",
+        "france24francais"
       ],
       "year": 2016,
       "confidence": 0.99
@@ -3432,9 +3432,9 @@
       ],
       "icon_alias": "",
       "cdn_candidates": [
-        "french-lover",
+        "frenchlover",
         "french_lover",
-        "frenchlover"
+        "french-lover"
       ],
       "year": 2016,
       "confidence": 0.99
@@ -3447,9 +3447,9 @@
       ],
       "icon_alias": "",
       "cdn_candidates": [
-        "ftvhd",
+        "ftv_hd",
         "ftv-hd",
-        "ftv_hd"
+        "ftvhd"
       ],
       "year": 2016,
       "confidence": 0.99
@@ -3462,9 +3462,9 @@
       ],
       "icon_alias": "",
       "cdn_candidates": [
-        "fuel_tv_hd",
         "fuel-tv-hd",
-        "fueltvhd"
+        "fueltvhd",
+        "fuel_tv_hd"
       ],
       "year": 2016,
       "confidence": 0.99
@@ -3477,8 +3477,8 @@
       ],
       "icon_alias": "",
       "cdn_candidates": [
-        "galaxytv",
-        "galaxy-tv"
+        "galaxy-tv",
+        "galaxytv"
       ],
       "year": 2016,
       "confidence": 0.99
@@ -3492,8 +3492,8 @@
       "icon_alias": "",
       "cdn_candidates": [
         "gameshow",
-        "game_show",
-        "game-show"
+        "game-show",
+        "game_show"
       ],
       "year": 2016,
       "confidence": 0.99
@@ -3506,9 +3506,9 @@
       ],
       "icon_alias": "",
       "cdn_candidates": [
+        "gingerhd",
         "ginger-hd",
-        "ginger_hd",
-        "gingerhd"
+        "ginger_hd"
       ],
       "year": 2016,
       "confidence": 0.99
@@ -3560,9 +3560,9 @@
       ],
       "icon_alias": "",
       "cdn_candidates": [
+        "globalstar",
         "global-star",
-        "global_star",
-        "globalstar"
+        "global_star"
       ],
       "year": 2016,
       "confidence": 0.99
@@ -3601,9 +3601,9 @@
       ],
       "icon_alias": "",
       "cdn_candidates": [
-        "gulli_girl",
+        "gulligirl",
         "gulli-girl",
-        "gulligirl"
+        "gulli_girl"
       ],
       "year": 2016,
       "confidence": 0.99
@@ -3642,9 +3642,9 @@
       ],
       "icon_alias": "",
       "cdn_candidates": [
-        "hardlife-tv",
+        "hardlife_tv",
         "hardlifetv",
-        "hardlife_tv"
+        "hardlife-tv"
       ],
       "year": 2016,
       "confidence": 0.99
@@ -3657,9 +3657,9 @@
       ],
       "icon_alias": "",
       "cdn_candidates": [
-        "hd-life",
         "hdlife",
-        "hd_life"
+        "hd_life",
+        "hd-life"
       ],
       "year": 2016,
       "confidence": 0.99
@@ -3724,9 +3724,9 @@
       ],
       "icon_alias": "",
       "cdn_candidates": [
+        "history_hd",
         "history-hd",
-        "historyhd",
-        "history_hd"
+        "historyhd"
       ],
       "year": 2016,
       "confidence": 0.99
@@ -3778,9 +3778,9 @@
       ],
       "icon_alias": "",
       "cdn_candidates": [
-        "hustler-3dhd",
+        "hustler_3dhd",
         "hustler3dhd",
-        "hustler_3dhd"
+        "hustler-3dhd"
       ],
       "year": 2016,
       "confidence": 0.99
@@ -3793,8 +3793,8 @@
       ],
       "icon_alias": "",
       "cdn_candidates": [
-        "hustlerhd",
         "hustler_hd",
+        "hustlerhd",
         "hustler-hd"
       ],
       "year": 2016,
@@ -3836,8 +3836,8 @@
       ],
       "icon_alias": "",
       "cdn_candidates": [
-        "ictv",
-        "ictv-ua"
+        "ictv-ua",
+        "ictv"
       ],
       "year": 2016,
       "confidence": 0.99
@@ -3850,9 +3850,9 @@
       ],
       "icon_alias": "",
       "cdn_candidates": [
-        "idfashion",
+        "id-fashion",
         "id_fashion",
-        "id-fashion"
+        "idfashion"
       ],
       "year": 2016,
       "confidence": 0.99
@@ -3957,8 +3957,8 @@
       "icon_alias": "",
       "cdn_candidates": [
         "insight_ultra_hd",
-        "insightultrahd",
-        "insight-ultra-hd"
+        "insight-ultra-hd",
+        "insightultrahd"
       ],
       "year": 2016,
       "confidence": 0.99
@@ -4011,8 +4011,8 @@
       "icon_alias": "",
       "cdn_candidates": [
         "iq-hd",
-        "iq_hd",
-        "iqhd"
+        "iqhd",
+        "iq_hd"
       ],
       "year": 2016,
       "confidence": 0.99
@@ -4118,9 +4118,9 @@
       ],
       "icon_alias": "",
       "cdn_candidates": [
-        "juce_tv",
         "juce-tv",
-        "jucetv"
+        "jucetv",
+        "juce_tv"
       ],
       "year": 2016,
       "confidence": 0.99
@@ -4341,10 +4341,10 @@
       ],
       "icon_alias": "",
       "cdn_candidates": [
-        "kino-polska-international",
-        "kinopolskainternational",
+        "kino_polska_international",
         "kinopolska-int",
-        "kino_polska_international"
+        "kino-polska-international",
+        "kinopolskainternational"
       ],
       "year": 2016,
       "confidence": 0.99
@@ -4357,10 +4357,10 @@
       ],
       "icon_alias": "",
       "cdn_candidates": [
-        "kinopolskamuz-int",
         "kinopolskamuzykainternational",
-        "kino_polska_muzyka_international",
-        "kino-polska-muzyka-international"
+        "kino-polska-muzyka-international",
+        "kinopolskamuz-int",
+        "kino_polska_muzyka_international"
       ],
       "year": 2016,
       "confidence": 0.99
@@ -4776,9 +4776,9 @@
       ],
       "icon_alias": "",
       "cdn_candidates": [
-        "lifenews78",
+        "lifenews-78",
         "lifenews_78",
-        "lifenews-78"
+        "lifenews78"
       ],
       "year": 2016,
       "confidence": 0.99
@@ -4844,8 +4844,8 @@
       "icon_alias": "",
       "cdn_candidates": [
         "luxehd",
-        "luxe-hd",
-        "luxe_hd"
+        "luxe_hd",
+        "luxe-hd"
       ],
       "year": 2016,
       "confidence": 0.99
@@ -4910,9 +4910,9 @@
       ],
       "icon_alias": "",
       "cdn_candidates": [
+        "m_television",
         "mtelevision",
-        "m-television",
-        "m_television"
+        "m-television"
       ],
       "year": 2016,
       "confidence": 0.99
@@ -5004,8 +5004,8 @@
       "icon_alias": "",
       "cdn_candidates": [
         "mantv",
-        "man_tv",
-        "man-tv"
+        "man-tv",
+        "man_tv"
       ],
       "year": 2016,
       "confidence": 0.99
@@ -5213,8 +5213,8 @@
       ],
       "icon_alias": "",
       "cdn_candidates": [
-        "maxxitv",
-        "maxxi-tv"
+        "maxxi-tv",
+        "maxxitv"
       ],
       "year": 2016,
       "confidence": 0.99
@@ -5240,9 +5240,9 @@
       ],
       "icon_alias": "",
       "cdn_candidates": [
-        "mcm-pop",
+        "mcmpop",
         "mcm_pop",
-        "mcmpop"
+        "mcm-pop"
       ],
       "year": 2016,
       "confidence": 0.99
@@ -5255,9 +5255,9 @@
       ],
       "icon_alias": "",
       "cdn_candidates": [
-        "mcm-top",
+        "mcmtop",
         "mcm_top",
-        "mcmtop"
+        "mcm-top"
       ],
       "year": 2016,
       "confidence": 0.99
@@ -5283,8 +5283,8 @@
       ],
       "icon_alias": "",
       "cdn_candidates": [
-        "melody_zen_tv",
         "melody-zen-tv",
+        "melody_zen_tv",
         "melodyzentv"
       ],
       "year": 2016,
@@ -5312,8 +5312,8 @@
       "icon_alias": "",
       "cdn_candidates": [
         "mezzo_live_hd",
-        "mezzolivehd",
-        "mezzo-live-hd"
+        "mezzo-live-hd",
+        "mezzolivehd"
       ],
       "year": 2016,
       "confidence": 0.99
@@ -5342,8 +5342,8 @@
       "icon_alias": "",
       "cdn_candidates": [
         "milady_television",
-        "miladytelevision",
-        "milady-television"
+        "milady-television",
+        "miladytelevision"
       ],
       "year": 2016,
       "confidence": 0.99
@@ -5592,10 +5592,10 @@
       ],
       "icon_alias": "",
       "cdn_candidates": [
-        "mtv_dance_international",
         "mtv-dance-international",
-        "mtv-dance-int",
-        "mtvdanceinternational"
+        "mtvdanceinternational",
+        "mtv_dance_international",
+        "mtv-dance-int"
       ],
       "year": 2016,
       "confidence": 0.99
@@ -5608,9 +5608,9 @@
       ],
       "icon_alias": "",
       "cdn_candidates": [
-        "mtv_hits",
         "mtvhits",
-        "mtv-hits"
+        "mtv-hits",
+        "mtv_hits"
       ],
       "year": 2016,
       "confidence": 0.99
@@ -5623,8 +5623,8 @@
       ],
       "icon_alias": "",
       "cdn_candidates": [
-        "mtvhitsinternational",
         "mtv_hits_international",
+        "mtvhitsinternational",
         "mtv-hits-int",
         "mtv-hits-international"
       ],
@@ -5639,9 +5639,9 @@
       ],
       "icon_alias": "",
       "cdn_candidates": [
+        "mtv_live_hd",
         "mtvlivehd",
-        "mtv-live-hd",
-        "mtv_live_hd"
+        "mtv-live-hd"
       ],
       "year": 2016,
       "confidence": 0.99
@@ -5655,8 +5655,8 @@
       "icon_alias": "",
       "cdn_candidates": [
         "mtv_rocks",
-        "mtv-rocks",
-        "mtvrocks"
+        "mtvrocks",
+        "mtv-rocks"
       ],
       "year": 2016,
       "confidence": 0.99
@@ -5669,10 +5669,10 @@
       ],
       "icon_alias": "",
       "cdn_candidates": [
-        "mtv-rocks-int",
-        "mtv-rocks-international",
         "mtvrocksinternational",
-        "mtv_rocks_international"
+        "mtv-rocks-international",
+        "mtv_rocks_international",
+        "mtv-rocks-int"
       ],
       "year": 2016,
       "confidence": 0.99
@@ -5686,8 +5686,8 @@
       "icon_alias": "",
       "cdn_candidates": [
         "mtvrussia",
-        "mtv_russia",
-        "mtv-russia"
+        "mtv-russia",
+        "mtv_russia"
       ],
       "year": 2016,
       "confidence": 0.99
@@ -5726,9 +5726,9 @@
       ],
       "icon_alias": "",
       "cdn_candidates": [
-        "museum_hd",
+        "museumhd",
         "museum-hd",
-        "museumhd"
+        "museum_hd"
       ],
       "year": 2016,
       "confidence": 0.99
@@ -5754,9 +5754,9 @@
       ],
       "icon_alias": "",
       "cdn_candidates": [
-        "musicbox_ru",
         "musicboxru",
-        "musicbox-ru"
+        "musicbox-ru",
+        "musicbox_ru"
       ],
       "year": 2016,
       "confidence": 0.99
@@ -5769,9 +5769,9 @@
       ],
       "icon_alias": "",
       "cdn_candidates": [
-        "musicbox-tv",
+        "musicbox_tv",
         "musicboxtv",
-        "musicbox_tv"
+        "musicbox-tv"
       ],
       "year": 2016,
       "confidence": 0.99
@@ -5784,9 +5784,9 @@
       ],
       "icon_alias": "",
       "cdn_candidates": [
+        "musicbox_ua",
         "musicboxua",
-        "musicbox-ua",
-        "musicbox_ua"
+        "musicbox-ua"
       ],
       "year": 2016,
       "confidence": 0.99
@@ -5799,9 +5799,9 @@
       ],
       "icon_alias": "",
       "cdn_candidates": [
-        "musicboxuahd",
+        "musicbox_ua_hd",
         "musicbox-ua-hd",
-        "musicbox_ua_hd"
+        "musicboxuahd"
       ],
       "year": 2016,
       "confidence": 0.99
@@ -6074,9 +6074,9 @@
       ],
       "icon_alias": "",
       "cdn_candidates": [
+        "natgeowild",
         "nat_geo_wild",
-        "nat-geo-wild",
-        "natgeowild"
+        "nat-geo-wild"
       ],
       "year": 2016,
       "confidence": 0.99
@@ -6089,9 +6089,9 @@
       ],
       "icon_alias": "",
       "cdn_candidates": [
-        "nat-geo-wild-hd",
+        "nat_geo_wild_hd",
         "natgeowildhd",
-        "nat_geo_wild_hd"
+        "nat-geo-wild-hd"
       ],
       "year": 2016,
       "confidence": 0.99
@@ -6104,9 +6104,9 @@
       ],
       "icon_alias": "",
       "cdn_candidates": [
-        "national-geographic",
         "national_geographic",
-        "nationalgeographic"
+        "nationalgeographic",
+        "national-geographic"
       ],
       "year": 2016,
       "confidence": 0.99
@@ -6119,9 +6119,9 @@
       ],
       "icon_alias": "",
       "cdn_candidates": [
+        "nationalgeographichd",
         "national_geographic_hd",
-        "national-geographic-hd",
-        "nationalgeographichd"
+        "national-geographic-hd"
       ],
       "year": 2016,
       "confidence": 0.99
@@ -6173,8 +6173,8 @@
       ],
       "icon_alias": "",
       "cdn_candidates": [
-        "newsone-ua",
-        "newsone"
+        "newsone",
+        "newsone-ua"
       ],
       "year": 2016,
       "confidence": 0.99
@@ -6187,8 +6187,8 @@
       ],
       "icon_alias": "",
       "cdn_candidates": [
-        "nexttv",
-        "next-tv"
+        "next-tv",
+        "nexttv"
       ],
       "year": 2016,
       "confidence": 0.99
@@ -6201,9 +6201,9 @@
       ],
       "icon_alias": "",
       "cdn_candidates": [
+        "nhk_world",
         "nhk-world",
-        "nhkworld",
-        "nhk_world"
+        "nhkworld"
       ],
       "year": 2016,
       "confidence": 0.99
@@ -6217,8 +6217,8 @@
       "icon_alias": "",
       "cdn_candidates": [
         "nick-jr",
-        "nick_jr",
-        "nickjr"
+        "nickjr",
+        "nick_jr"
       ],
       "year": 2016,
       "confidence": 0.99
@@ -6259,8 +6259,8 @@
       ],
       "icon_alias": "",
       "cdn_candidates": [
-        "nickelodeon-ru",
-        "nickelodeon"
+        "nickelodeon",
+        "nickelodeon-ru"
       ],
       "year": 2016,
       "confidence": 0.99
@@ -6652,9 +6652,9 @@
       ],
       "icon_alias": "",
       "cdn_candidates": [
-        "ocean_tv",
         "oceantv",
-        "ocean-tv"
+        "ocean-tv",
+        "ocean_tv"
       ],
       "year": 2016,
       "confidence": 0.99
@@ -6667,8 +6667,8 @@
       ],
       "icon_alias": "",
       "cdn_candidates": [
-        "odessa_int",
         "odessaint",
+        "odessa_int",
         "odessa-int"
       ],
       "year": 2016,
@@ -6838,9 +6838,9 @@
       ],
       "icon_alias": "",
       "cdn_candidates": [
+        "outdoor_channel",
         "outdoorchannel",
-        "outdoor-channel",
-        "outdoor_channel"
+        "outdoor-channel"
       ],
       "year": 2016,
       "confidence": 0.99
@@ -6853,9 +6853,9 @@
       ],
       "icon_alias": "",
       "cdn_candidates": [
-        "outdoor_channel_hd",
+        "outdoor-channel-hd",
         "outdoorchannelhd",
-        "outdoor-channel-hd"
+        "outdoor_channel_hd"
       ],
       "year": 2016,
       "confidence": 0.99
@@ -6907,9 +6907,9 @@
       ],
       "icon_alias": "",
       "cdn_candidates": [
-        "paramountchannel",
         "paramount-channel",
-        "paramount_channel"
+        "paramount_channel",
+        "paramountchannel"
       ],
       "year": 2016,
       "confidence": 0.99
@@ -6922,9 +6922,9 @@
       ],
       "icon_alias": "",
       "cdn_candidates": [
-        "paramount_channel_hd",
+        "paramountchannelhd",
         "paramount-channel-hd",
-        "paramountchannelhd"
+        "paramount_channel_hd"
       ],
       "year": 2016,
       "confidence": 0.99
@@ -6965,9 +6965,9 @@
       ],
       "icon_alias": "",
       "cdn_candidates": [
-        "penthouse-hd",
+        "penthouse_hd",
         "penthousehd",
-        "penthouse_hd"
+        "penthouse-hd"
       ],
       "year": 2016,
       "confidence": 0.99
@@ -7383,9 +7383,9 @@
       ],
       "icon_alias": "",
       "cdn_candidates": [
-        "playboytv",
         "playboy-tv",
-        "playboy_tv"
+        "playboy_tv",
+        "playboytv"
       ],
       "year": 2016,
       "confidence": 0.99
@@ -7398,8 +7398,8 @@
       ],
       "icon_alias": "",
       "cdn_candidates": [
-        "playboytvuk",
         "playboy-tv-uk",
+        "playboytvuk",
         "playboy_tv_uk"
       ],
       "year": 2016,
@@ -7478,9 +7478,9 @@
       ],
       "icon_alias": "",
       "cdn_candidates": [
+        "private_tv",
         "private-tv",
-        "privatetv",
-        "private_tv"
+        "privatetv"
       ],
       "year": 2016,
       "confidence": 0.99
@@ -7493,9 +7493,9 @@
       ],
       "icon_alias": "",
       "cdn_candidates": [
+        "pro-business",
         "probusiness",
-        "pro_business",
-        "pro-business"
+        "pro_business"
       ],
       "year": 2016,
       "confidence": 0.99
@@ -7834,8 +7834,8 @@
       "icon_alias": "",
       "cdn_candidates": [
         "riga-tv24",
-        "rigatv24",
-        "riga_tv24"
+        "riga_tv24",
+        "rigatv24"
       ],
       "year": 2016,
       "confidence": 0.99
@@ -7978,9 +7978,9 @@
       ],
       "icon_alias": "",
       "cdn_candidates": [
-        "rtdoc",
         "rt-doc",
-        "rt_doc"
+        "rt_doc",
+        "rtdoc"
       ],
       "year": 2016,
       "confidence": 0.99
@@ -7994,9 +7994,9 @@
       "icon_alias": "",
       "cdn_candidates": [
         "rt_espanol",
+        "rt-espanol",
         "rt-es",
-        "rtespanol",
-        "rt-espanol"
+        "rtespanol"
       ],
       "year": 2016,
       "confidence": 0.99
@@ -8061,9 +8061,9 @@
       ],
       "icon_alias": "",
       "cdn_candidates": [
-        "rtghd",
+        "rtg_hd",
         "rtg-hd",
-        "rtg_hd"
+        "rtghd"
       ],
       "year": 2016,
       "confidence": 0.99
@@ -8076,10 +8076,10 @@
       ],
       "icon_alias": "",
       "cdn_candidates": [
-        "rtg-int",
         "rtg-international",
-        "rtginternational",
-        "rtg_international"
+        "rtg_international",
+        "rtg-int",
+        "rtginternational"
       ],
       "year": 2016,
       "confidence": 0.99
@@ -8092,9 +8092,9 @@
       ],
       "icon_alias": "",
       "cdn_candidates": [
-        "rtg_tv",
         "rtgtv",
-        "rtg-tv"
+        "rtg-tv",
+        "rtg_tv"
       ],
       "year": 2016,
       "confidence": 0.99
@@ -8250,9 +8250,9 @@
       ],
       "icon_alias": "",
       "cdn_candidates": [
+        "rusong-tv",
         "rusongtv",
-        "rusong_tv",
-        "rusong-tv"
+        "rusong_tv"
       ],
       "year": 2016,
       "confidence": 0.99
@@ -8266,8 +8266,8 @@
       "icon_alias": "",
       "cdn_candidates": [
         "russia-today",
-        "russia_today",
-        "russiatoday"
+        "russiatoday",
+        "russia_today"
       ],
       "year": 2016,
       "confidence": 0.99
@@ -8280,9 +8280,9 @@
       ],
       "icon_alias": "",
       "cdn_candidates": [
-        "russia_today_hd",
+        "russiatodayhd",
         "russia-today-hd",
-        "russiatodayhd"
+        "russia_today_hd"
       ],
       "year": 2016,
       "confidence": 0.99
@@ -8308,9 +8308,9 @@
       ],
       "icon_alias": "",
       "cdn_candidates": [
-        "russian_musicbox",
         "russian-musicbox",
-        "russianmusicbox"
+        "russianmusicbox",
+        "russian_musicbox"
       ],
       "year": 2016,
       "confidence": 0.99
@@ -8324,8 +8324,8 @@
       "icon_alias": "",
       "cdn_candidates": [
         "russian_musicbox_hd",
-        "russianmusicboxhd",
-        "russian-musicbox-hd"
+        "russian-musicbox-hd",
+        "russianmusicboxhd"
       ],
       "year": 2016,
       "confidence": 0.99
@@ -8338,8 +8338,8 @@
       ],
       "icon_alias": "",
       "cdn_candidates": [
-        "russian_travel_guide",
         "russian-travel-guide",
+        "russian_travel_guide",
         "russiantravelguide"
       ],
       "year": 2016,
@@ -8590,8 +8590,8 @@
       "icon_alias": "",
       "cdn_candidates": [
         "sethd",
-        "set_hd",
-        "set-hd"
+        "set-hd",
+        "set_hd"
       ],
       "year": 2016,
       "confidence": 0.99
@@ -8618,9 +8618,9 @@
       "icon_alias": "",
       "cdn_candidates": [
         "setanta-sports-eurasia",
-        "setanta-sports",
         "setantasportseurasia",
-        "setanta_sports_eurasia"
+        "setanta_sports_eurasia",
+        "setanta-sports"
       ],
       "year": 2016,
       "confidence": 0.99
@@ -8634,8 +8634,8 @@
       "icon_alias": "",
       "cdn_candidates": [
         "setanta-sports-georgia",
-        "setantasportsgeorgia",
-        "setanta_sports_georgia"
+        "setanta_sports_georgia",
+        "setantasportsgeorgia"
       ],
       "year": 2016,
       "confidence": 0.99
@@ -8649,8 +8649,8 @@
       "icon_alias": "",
       "cdn_candidates": [
         "setantasports",
-        "setanta-sports-plus",
         "setanta_sports_",
+        "setanta-sports-plus",
         "setanta-sports-"
       ],
       "year": 2016,
@@ -8769,8 +8769,8 @@
       "icon_alias": "",
       "cdn_candidates": [
         "shoppinglive",
-        "shopping_live",
-        "shopping-live"
+        "shopping-live",
+        "shopping_live"
       ],
       "year": 2016,
       "confidence": 0.99
@@ -8783,9 +8783,9 @@
       ],
       "icon_alias": "",
       "cdn_candidates": [
+        "shopping_tv",
         "shopping-tv",
-        "shoppingtv",
-        "shopping_tv"
+        "shoppingtv"
       ],
       "year": 2016,
       "confidence": 0.99
@@ -8824,9 +8824,9 @@
       ],
       "icon_alias": "",
       "cdn_candidates": [
+        "slowhd",
         "slow-hd",
-        "slow_hd",
-        "slowhd"
+        "slow_hd"
       ],
       "year": 2016,
       "confidence": 0.99
@@ -8865,9 +8865,9 @@
       ],
       "icon_alias": "",
       "cdn_candidates": [
-        "sochi_life",
+        "sochi-life",
         "sochilife",
-        "sochi-life"
+        "sochi_life"
       ],
       "year": 2016,
       "confidence": 0.99
@@ -8893,10 +8893,10 @@
       ],
       "icon_alias": "",
       "cdn_candidates": [
-        "sony-sci-fi",
-        "sonyscifi",
         "sony_scifi",
-        "sony-scifi"
+        "sony-scifi",
+        "sonyscifi",
+        "sony-sci-fi"
       ],
       "year": 2016,
       "confidence": 0.99
@@ -8910,8 +8910,8 @@
       "icon_alias": "",
       "cdn_candidates": [
         "sony-turbo",
-        "sonyturbo",
-        "sony_turbo"
+        "sony_turbo",
+        "sonyturbo"
       ],
       "year": 2016,
       "confidence": 0.99
@@ -9041,9 +9041,9 @@
       ],
       "icon_alias": "",
       "cdn_candidates": [
+        "star-cinema",
         "star_cinema",
-        "starcinema",
-        "star-cinema"
+        "starcinema"
       ],
       "year": 2016,
       "confidence": 0.99
@@ -9056,8 +9056,8 @@
       ],
       "icon_alias": "",
       "cdn_candidates": [
-        "starfamily",
         "star-family",
+        "starfamily",
         "star_family"
       ],
       "year": 2016,
@@ -9502,10 +9502,10 @@
       ],
       "icon_alias": "",
       "cdn_candidates": [
-        "topshoptv",
-        "top-shop-tv",
+        "tiop-shop-tv",
         "top_shop_tv",
-        "tiop-shop-tv"
+        "top-shop-tv",
+        "topshoptv"
       ],
       "year": 2016,
       "confidence": 0.99
@@ -9544,9 +9544,9 @@
       ],
       "icon_alias": "",
       "cdn_candidates": [
-        "tlchd",
         "tlc-hd",
-        "tlc_hd"
+        "tlc_hd",
+        "tlchd"
       ],
       "year": 2016,
       "confidence": 0.99
@@ -9559,10 +9559,10 @@
       ],
       "icon_alias": "",
       "cdn_candidates": [
-        "tlcpanregional",
+        "tlc-panregional",
         "tlc-pan-regional",
-        "tlc_pan_regional",
-        "tlc-panregional"
+        "tlcpanregional",
+        "tlc_pan_regional"
       ],
       "year": 2016,
       "confidence": 0.99
@@ -9913,9 +9913,9 @@
       ],
       "icon_alias": "",
       "cdn_candidates": [
-        "topsong-tv",
+        "topsong_tv",
         "topsongtv",
-        "topsong_tv"
+        "topsong-tv"
       ],
       "year": 2016,
       "confidence": 0.99
@@ -9929,8 +9929,8 @@
       "icon_alias": "",
       "cdn_candidates": [
         "trace-sport-stars",
-        "trace_sport_stars",
-        "tracesportstars"
+        "tracesportstars",
+        "trace_sport_stars"
       ],
       "year": 2016,
       "confidence": 0.99
@@ -9943,9 +9943,9 @@
       ],
       "icon_alias": "",
       "cdn_candidates": [
-        "trace-sport-stars-hd",
+        "tracesportstarshd",
         "trace_sport_stars_hd",
-        "tracesportstarshd"
+        "trace-sport-stars-hd"
       ],
       "year": 2016,
       "confidence": 0.99
@@ -9973,9 +9973,9 @@
       ],
       "icon_alias": "",
       "cdn_candidates": [
+        "traceurbanhd",
         "trace_urban_hd",
-        "trace-urban-hd",
-        "traceurbanhd"
+        "trace-urban-hd"
       ],
       "year": 2016,
       "confidence": 0.99
@@ -9988,8 +9988,8 @@
       ],
       "icon_alias": "",
       "cdn_candidates": [
-        "travel-adventure",
-        "traveladventure"
+        "traveladventure",
+        "travel-adventure"
       ],
       "year": 2016,
       "confidence": 0.99
@@ -10002,10 +10002,10 @@
       ],
       "icon_alias": "",
       "cdn_candidates": [
+        "traveladventure-hd",
         "traveladventurehd",
-        "travel-adventure-hd",
         "traveladventure_hd",
-        "traveladventure-hd"
+        "travel-adventure-hd"
       ],
       "year": 2016,
       "confidence": 0.99
@@ -10019,8 +10019,8 @@
       "icon_alias": "",
       "cdn_candidates": [
         "travel_channel",
-        "travelchannel",
-        "travel-channel"
+        "travel-channel",
+        "travelchannel"
       ],
       "year": 2016,
       "confidence": 0.99
@@ -10033,9 +10033,9 @@
       ],
       "icon_alias": "",
       "cdn_candidates": [
-        "travel-channel-hd",
         "travelchannelhd",
-        "travel_channel_hd"
+        "travel_channel_hd",
+        "travel-channel-hd"
       ],
       "year": 2016,
       "confidence": 0.99
@@ -10232,9 +10232,9 @@
       ],
       "icon_alias": "",
       "cdn_candidates": [
+        "tv_mail",
         "tvmail",
-        "tv-mail",
-        "tv_mail"
+        "tv-mail"
       ],
       "year": 2016,
       "confidence": 0.99
@@ -10261,9 +10261,9 @@
       ],
       "icon_alias": "",
       "cdn_candidates": [
+        "tv-sale",
         "tv_sale",
-        "tvsale",
-        "tv-sale"
+        "tvsale"
       ],
       "year": 2016,
       "confidence": 0.99
@@ -10329,8 +10329,8 @@
       "icon_alias": "",
       "cdn_candidates": [
         "tv1000_action",
-        "tv1000action",
-        "tv1000-action"
+        "tv1000-action",
+        "tv1000action"
       ],
       "year": 2016,
       "confidence": 0.99
@@ -10373,9 +10373,9 @@
       ],
       "icon_alias": "",
       "cdn_candidates": [
-        "tv1000-comedy-hd",
         "tv1000_comedy_hd",
-        "tv1000comedyhd"
+        "tv1000comedyhd",
+        "tv1000-comedy-hd"
       ],
       "year": 2016,
       "confidence": 0.99
@@ -10388,8 +10388,8 @@
       ],
       "icon_alias": "",
       "cdn_candidates": [
-        "tv1000_east",
         "tv1000east",
+        "tv1000_east",
         "tv1000-east"
       ],
       "year": 2016,
@@ -10403,9 +10403,9 @@
       ],
       "icon_alias": "",
       "cdn_candidates": [
-        "tv1000_megahit",
+        "tv1000megahit",
         "tv1000-megahit",
-        "tv1000megahit"
+        "tv1000_megahit"
       ],
       "year": 2016,
       "confidence": 0.99
@@ -10433,8 +10433,8 @@
       ],
       "icon_alias": "",
       "cdn_candidates": [
-        "tv1000-premium",
         "tv1000premium",
+        "tv1000-premium",
         "tv1000_premium"
       ],
       "year": 2016,
@@ -10448,8 +10448,8 @@
       ],
       "icon_alias": "",
       "cdn_candidates": [
-        "tv1000-premium-hd",
         "tv1000_premium_hd",
+        "tv1000-premium-hd",
         "tv1000premiumhd"
       ],
       "year": 2016,
@@ -10606,10 +10606,10 @@
       ],
       "icon_alias": "",
       "cdn_candidates": [
+        "tv5-monde",
         "tv5_monde_europe",
         "tv5mondeeurope",
-        "tv5-monde-europe",
-        "tv5-monde"
+        "tv5-monde-europe"
       ],
       "year": 2016,
       "confidence": 0.99
@@ -10778,9 +10778,9 @@
       ],
       "icon_alias": "",
       "cdn_candidates": [
-        "tvp-info",
+        "tvp_info",
         "tvpinfo",
-        "tvp_info"
+        "tvp-info"
       ],
       "year": 2016,
       "confidence": 0.99
@@ -10808,9 +10808,9 @@
       ],
       "icon_alias": "",
       "cdn_candidates": [
+        "tvppolonia",
         "tvp-polonia",
-        "tvp_polonia",
-        "tvppolonia"
+        "tvp_polonia"
       ],
       "year": 2016,
       "confidence": 0.99
@@ -10903,8 +10903,8 @@
       ],
       "icon_alias": "",
       "cdn_candidates": [
-        "ua-tv",
-        "uatv"
+        "uatv",
+        "ua-tv"
       ],
       "year": 2016,
       "confidence": 0.99
@@ -11023,9 +11023,9 @@
       ],
       "icon_alias": "",
       "cdn_candidates": [
+        "utvhd",
         "utv-hd",
-        "utv_hd",
-        "utvhd"
+        "utv_hd"
       ],
       "year": 2016,
       "confidence": 0.99
@@ -11090,9 +11090,9 @@
       ],
       "icon_alias": "",
       "cdn_candidates": [
-        "vh1classic",
+        "vh1-classic",
         "vh1_classic",
-        "vh1-classic"
+        "vh1classic"
       ],
       "year": 2016,
       "confidence": 0.99
@@ -11119,9 +11119,9 @@
       ],
       "icon_alias": "",
       "cdn_candidates": [
+        "viasat_explore",
         "viasatexplore",
-        "viasat-explore",
-        "viasat_explore"
+        "viasat-explore"
       ],
       "year": 2016,
       "confidence": 0.99
@@ -11175,8 +11175,8 @@
       ],
       "icon_alias": "",
       "cdn_candidates": [
-        "viasat_golf",
         "viasatgolf",
+        "viasat_golf",
         "viasat-golf"
       ],
       "year": 2016,
@@ -11190,9 +11190,9 @@
       ],
       "icon_alias": "",
       "cdn_candidates": [
+        "viasat-golf-hd",
         "viasat_golf_hd",
-        "viasatgolfhd",
-        "viasat-golf-hd"
+        "viasatgolfhd"
       ],
       "year": 2016,
       "confidence": 0.99
@@ -11205,8 +11205,8 @@
       ],
       "icon_alias": "",
       "cdn_candidates": [
-        "viasathistory",
         "viasat_history",
+        "viasathistory",
         "viasat-history"
       ],
       "year": 2016,
@@ -11220,9 +11220,9 @@
       ],
       "icon_alias": "",
       "cdn_candidates": [
-        "viasat_history_hd",
         "viasat-history-hd",
-        "viasathistoryhd"
+        "viasathistoryhd",
+        "viasat_history_hd"
       ],
       "year": 2016,
       "confidence": 0.99
@@ -11235,9 +11235,9 @@
       ],
       "icon_alias": "",
       "cdn_candidates": [
+        "viasat_nature",
         "viasat-nature",
-        "viasatnature",
-        "viasat_nature"
+        "viasatnature"
       ],
       "year": 2016,
       "confidence": 0.99
@@ -11250,9 +11250,9 @@
       ],
       "icon_alias": "",
       "cdn_candidates": [
-        "viasatnaturecee",
+        "viasat-nature-cee",
         "viasat_nature_cee",
-        "viasat-nature-cee"
+        "viasatnaturecee"
       ],
       "year": 2016,
       "confidence": 0.99
@@ -11291,9 +11291,9 @@
       ],
       "icon_alias": "",
       "cdn_candidates": [
-        "viasat_sport_baltics",
         "viasatsportbaltics",
-        "viasat-sport-baltics"
+        "viasat-sport-baltics",
+        "viasat_sport_baltics"
       ],
       "year": 2016,
       "confidence": 0.99
@@ -11464,9 +11464,9 @@
       ],
       "icon_alias": "",
       "cdn_candidates": [
-        "worldbusinesschannel",
+        "world_business_channel",
         "world-business-channel",
-        "world_business_channel"
+        "worldbusinesschannel"
       ],
       "year": 2016,
       "confidence": 0.99
@@ -11479,9 +11479,9 @@
       ],
       "icon_alias": "",
       "cdn_candidates": [
-        "worldfashionchannel",
         "world-fashion-channel",
-        "world_fashion_channel"
+        "world_fashion_channel",
+        "worldfashionchannel"
       ],
       "year": 2016,
       "confidence": 0.99
@@ -11494,8 +11494,8 @@
       ],
       "icon_alias": "",
       "cdn_candidates": [
-        "world_music_channel",
         "worldmusicchannel",
+        "world_music_channel",
         "world-music-channel"
       ],
       "year": 2016,
@@ -11522,8 +11522,8 @@
       ],
       "icon_alias": "",
       "cdn_candidates": [
-        "xsport",
-        "xsport-ua"
+        "xsport-ua",
+        "xsport"
       ],
       "year": 2016,
       "confidence": 0.99
@@ -11692,8 +11692,8 @@
       ],
       "icon_alias": "",
       "cdn_candidates": [
-        "zeetv",
-        "zee-tv"
+        "zee-tv",
+        "zeetv"
       ],
       "year": 2016,
       "confidence": 0.99
@@ -11824,8 +11824,8 @@
       ],
       "icon_alias": "",
       "cdn_candidates": [
-        "zoom",
-        "zoom-ua"
+        "zoom-ua",
+        "zoom"
       ],
       "year": 2016,
       "confidence": 0.99
@@ -11851,8 +11851,8 @@
       ],
       "icon_alias": "",
       "cdn_candidates": [
-        "zoo-tv",
         "zootv",
+        "zoo-tv",
         "zoo_tv"
       ],
       "year": 2016,
