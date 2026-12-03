@@ -103345,11 +103345,11 @@ http://nocable.cc:8080/live/s5pPNV/514479/335309.m3u8
 http://nocable.cc:8080/live/s5pPNV/514479/335310.m3u8
 #EXTINF:-1 tvg-id="None" tvg-logo="" group-title="Christmas",US XMAS Christmas Plus 
 http://nocable.cc:8080/live/s5pPNV/514479/335313.m3u8
-#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NBA",USA NBA 01: Memphis Grizzlies vs Detroit Pistons @ 07:00 PM EST
+#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NBA",USA NBA 01: Washington Wizards  vs  Miami Heat
 http://nocable.cc:8080/live/s5pPNV/514479/335315.m3u8
-#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NBA",USA NBA 02: Denver Nuggets vs Philadelphia 76ers @ 07:00 PM EST
+#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NBA",USA NBA 02: 	 Cleveland Cavaliers  vs  Chicago Bulls
 http://nocable.cc:8080/live/s5pPNV/514479/335316.m3u8
-#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NBA",USA NBA 03: Charlotte Hornets vs Boston Celtics @ 07:30 PM EST
+#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NBA",USA NBA 03: Utah Jazz  vs  Portland Trail Blazers
 http://nocable.cc:8080/live/s5pPNV/514479/335317.m3u8
 #EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NBA",USA NBA 04: Toronto Raptors vs San Antonio Spurs @ 08:00 PM EST
 http://nocable.cc:8080/live/s5pPNV/514479/335318.m3u8
@@ -103379,9 +103379,31 @@ http://nocable.cc:8080/live/s5pPNV/514479/335329.m3u8
 http://nocable.cc:8080/live/s5pPNV/514479/335330.m3u8
 #EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NBA",NBA 06:Clippers @ Suns
 http://nocable.cc:8080/live/s5pPNV/514479/335331.m3u8
-#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NHL",USA NHL 01: TBL VS MTL (Prime Feed ) @ 7:30 pm
-http://nocable.cc:8080/live/s5pPNV/514479/335332.m3u8
-#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NHL",USA NHL 02: Pittsburgh Penguins vs St. Louis Blues @ 08:00 PM EST
-http://nocable.cc:8080/live/s5pPNV/514479/335333.m3u8
-#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NHL",USA NHL 03: Winnipeg Jets vs Utah Mammoth @ 09:30 PM EST
-http://nocable.cc:8080/live/s5pPNV/514479/335334.m3u8
+#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NHL",USA NHL 01: FLA VS TOR (TVAS Feed ) @ 7:00 pm
+http://nocable.cc:8080/live/s5pPNV/514479/335336.m3u8
+#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NHL",USA NHL 02: NJD VS OTT (RDS Feed ) @ 7:00 pm
+http://nocable.cc:8080/live/s5pPNV/514479/335337.m3u8
+#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NHL",USA NHL 03: COL VS DET (ALT Feed ) @ 7:00 pm
+http://nocable.cc:8080/live/s5pPNV/514479/335338.m3u8
+#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NHL",USA NHL 04: SJS VS NYR (NBCSCA Feed ) @ 7:00 pm
+http://nocable.cc:8080/live/s5pPNV/514479/335339.m3u8
+#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NHL",USA Real NHL 05: EDM VS ANA (SN Feed ) @ 10:00 pm
+http://nocable.cc:8080/live/s5pPNV/514479/335340.m3u8
+#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NHL",USA NHL 06: BUF VS CGY (SN1 Feed ) @ 8:00 pm
+http://nocable.cc:8080/live/s5pPNV/514479/335341.m3u8
+#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NHL",USA NHL 07: WSH VS EDM (SN Feed ) @ 8:00 pm
+http://nocable.cc:8080/live/s5pPNV/514479/335342.m3u8
+#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NHL",USA NHL 08: WSH VS EDM (TVAS2 Feed ) @ 8:00 pm
+http://nocable.cc:8080/live/s5pPNV/514479/335343.m3u8
+#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NHL",USA NHL 09: UTA VS VGK (SN360 Feed ) @ 10:00 pm
+http://nocable.cc:8080/live/s5pPNV/514479/335344.m3u8
+#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NHL",USA NHL 10: Columbus Blue Jackets vs Carolina Hurricanes @ 07:00 PM EST
+http://nocable.cc:8080/live/s5pPNV/514479/335345.m3u8
+#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NHL",USA NHL 11: New York Islanders vs Philadelphia Flyers @ 07:30 PM EST
+http://nocable.cc:8080/live/s5pPNV/514479/335346.m3u8
+#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NHL",USA NHL 12: Chicago Blackhawks vs Nashville Predators @ 08:00 PM EST
+http://nocable.cc:8080/live/s5pPNV/514479/335347.m3u8
+#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NHL",USA NHL 13: Dallas Stars vs Seattle Kraken @ 10:00 PM EST
+http://nocable.cc:8080/live/s5pPNV/514479/335348.m3u8
+#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NHL",USA NHL 14: Minnesota Wild vs Los Angeles Kings @ 10:00 PM EST
+http://nocable.cc:8080/live/s5pPNV/514479/335349.m3u8
