@@ -15,8 +15,8 @@
   "not_valid_m3u8": 2754,
   "classifications": {
     "M3U8_MASTER": 46,
-    "HTML": 2744,
-    "NOT_FOUND": 10
+    "NOT_FOUND": 11,
+    "HTML": 2743
   },
-  "elapsed_seconds": 2276.33
+  "elapsed_seconds": 2598.08
 }
