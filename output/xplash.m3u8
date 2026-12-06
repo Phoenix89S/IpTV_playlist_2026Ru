@@ -12043,7 +12043,7 @@ http://nocable.cc:8080/live/s5pPNV/514479/188776.m3u8
 http://nocable.cc:8080/live/s5pPNV/514479/188777.m3u8
 #EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NFL",USA | NFL REDZONE 3
 http://nocable.cc:8080/live/s5pPNV/514479/208830.m3u8
-#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NFL",NFL 00: 
+#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NFL",NFL 00: Cincinnati Bengals  vs  Cleveland Browns
 http://nocable.cc:8080/live/s5pPNV/514479/208896.m3u8
 #EXTINF:-1 tvg-id="None" tvg-logo="" group-title="Sports Fanatic's ",US (LN) HBCU Go
 http://nocable.cc:8080/live/s5pPNV/514479/209775.m3u8
@@ -12117,27 +12117,27 @@ http://nocable.cc:8080/live/s5pPNV/514479/224556.m3u8
 http://nocable.cc:8080/live/s5pPNV/514479/224557.m3u8
 #EXTINF:-1 tvg-id="my17wphl.us" tvg-logo="" group-title="USA | NEWS | REGIONALS ",US PHL17 (WPHL-TV) Philadelphia 
 http://nocable.cc:8080/live/s5pPNV/514479/224582.m3u8
-#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NFL",NFL 01: 
+#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NFL",NFL 01:  Detroit Lions  vs  Atlanta Falcons
 http://nocable.cc:8080/live/s5pPNV/514479/252010.m3u8
-#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NFL",NFL 02:
+#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NFL",NFL 02: Green Bay Packers  vs  New Orleans Saints
 http://nocable.cc:8080/live/s5pPNV/514479/252011.m3u8
-#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NFL",NFL 03: 
+#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NFL",NFL 03: Jacksonville Jaguars  vs  Chicago Bears
 http://nocable.cc:8080/live/s5pPNV/514479/252012.m3u8
-#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NFL",NFL 04
+#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NFL",NFL 04 Los Angeles Chargers  vs  Tampa Bay Buccaneers
 http://nocable.cc:8080/live/s5pPNV/514479/252013.m3u8
-#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NFL",NFL 05: 
+#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NFL",NFL 05: San Francisco 49ers  vs  New York Giants
 http://nocable.cc:8080/live/s5pPNV/514479/252014.m3u8
-#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NFL",NFL 06: 
+#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NFL",NFL 06: Washington Commanders  vs  Tennessee Titans
 http://nocable.cc:8080/live/s5pPNV/514479/252015.m3u8
-#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NFL",NFL 07: 
+#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NFL",NFL 07: Miami Dolphins  vs  Denver Broncos
 http://nocable.cc:8080/live/s5pPNV/514479/252016.m3u8
-#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NFL",NFL 08:  
+#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NFL",NFL 08:  Philadelphia Eagles  vs  Arizona Cardinals
 http://nocable.cc:8080/live/s5pPNV/514479/252017.m3u8
-#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NFL",NFL 09:  
+#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NFL",NFL 09:  Buffalo Bills  vs  New England Patriots
 http://nocable.cc:8080/live/s5pPNV/514479/252018.m3u8
-#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NFL",NFL 10: 
+#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NFL",NFL 10: Carolina Panthers  vs  Minnesota Vikings
 http://nocable.cc:8080/live/s5pPNV/514479/252019.m3u8
-#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NFL",NFL 11: 
+#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NFL",NFL 11: Houston Texans  vs  Pittsburgh Steelers
 http://nocable.cc:8080/live/s5pPNV/514479/252020.m3u8
 #EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NFL",NFL 12: 
 http://nocable.cc:8080/live/s5pPNV/514479/252021.m3u8
@@ -103269,39 +103269,95 @@ http://nocable.cc:8080/live/s5pPNV/514479/335309.m3u8
 http://nocable.cc:8080/live/s5pPNV/514479/335310.m3u8
 #EXTINF:-1 tvg-id="None" tvg-logo="" group-title="Christmas",US XMAS Christmas Plus 
 http://nocable.cc:8080/live/s5pPNV/514479/335313.m3u8
-#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NBA",USA NBA 01: 	Philadelphia 76ers  vs  Atlanta Hawks
-http://nocable.cc:8080/live/s5pPNV/514479/335315.m3u8
-#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NBA",USA NBA 02: 	 Cleveland Cavaliers  vs  Chicago Bulls
-http://nocable.cc:8080/live/s5pPNV/514479/335316.m3u8
-#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NHL",USA NHL 01: San Jose Sharks  vs  New York Islanders
-http://nocable.cc:8080/live/s5pPNV/514479/335336.m3u8
-#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NHL",USA NHL 02: Chicago Blackhawks  vs  St. Louis Blues
-http://nocable.cc:8080/live/s5pPNV/514479/335337.m3u8
-#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NHL",USA NHL 03: Buffalo Sabres  vs  Vancouver Canucks
-http://nocable.cc:8080/live/s5pPNV/514479/335338.m3u8
-#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NHL",USA NHL 04: Seattle Kraken  vs  Anaheim Ducks
-http://nocable.cc:8080/live/s5pPNV/514479/335339.m3u8
-#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="PPV | UFC",PPV EVENT 01: Shooto Brazil 142 (12.4 7:00 PM ET)
-http://nocable.cc:8080/live/s5pPNV/514479/335360.m3u8
-#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="PPV | UFC",PPV EVENT 02: Budo Sento Championship 38 (12.4 8:00 PM ET)
-http://nocable.cc:8080/live/s5pPNV/514479/335361.m3u8
-#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="PPV | UFC",PPV EVENT 03: Cage Fury FC 162 (12.4 8:30 PM ET)
-http://nocable.cc:8080/live/s5pPNV/514479/335362.m3u8
-#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="PPV | UFC",PPV EVENT 04: Tuff N Uff 159 (12.4 10:00 PM ET)
-http://nocable.cc:8080/live/s5pPNV/514479/335363.m3u8
-#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="PPV | UFC",PPV EVENT 05: BKFC FN Pague vs. Richman (12.4 8:00 PM ET)
-http://nocable.cc:8080/live/s5pPNV/514479/335364.m3u8
-#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="PPV | UFC",PPV EVENT 06: PRELIMS Azim vs. Valenzuela (12.4 12:00 PM ET)
-http://nocable.cc:8080/live/s5pPNV/514479/335365.m3u8
-#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="PPV | UFC",PPV EVENT 07: Azim vs. Valenzuela (12.4 2:00 PM ET)
-http://nocable.cc:8080/live/s5pPNV/514479/335366.m3u8
-#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NCAAF",NCAAF 01 Jacksonville State @ Liberty 6PM
-http://nocable.cc:8080/live/s5pPNV/514479/335367.m3u8
-#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NCAAF",NCAAF 02 Louisiana Tech @ Georgia Southern 7PM
-http://nocable.cc:8080/live/s5pPNV/514479/335368.m3u8
-#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NCAAF",NCAAF 03  Texas Tech vs Utah 8pm
-http://nocable.cc:8080/live/s5pPNV/514479/335369.m3u8
-#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NCAAF",NCAAF 04 San Diego State @ Boise State 8PM
-http://nocable.cc:8080/live/s5pPNV/514479/335370.m3u8
-#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NCAAF",NCAAF 05 North Dakota State @ New Mexico 9PM
-http://nocable.cc:8080/live/s5pPNV/514479/335371.m3u8
+#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="PPV | UFC",PPV EVENT 01: PRELIMS UFC FN (12.5 10:00 AM ET)
+http://nocable.cc:8080/live/s5pPNV/514479/335378.m3u8
+#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="PPV | UFC",PPV EVENT 02: PRELIMS UFC FN (12.5 10:00 AM ET)
+http://nocable.cc:8080/live/s5pPNV/514479/335379.m3u8
+#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="PPV | UFC",PPV EVENT 03: UFC FN Adesanya vs. Kopylov (12.5 1:00 PM ET)
+http://nocable.cc:8080/live/s5pPNV/514479/335380.m3u8
+#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="PPV | UFC",PPV EVENT 04: UFC FN Adesanya vs. Kopylov (12.5 1:00 PM ET)
+http://nocable.cc:8080/live/s5pPNV/514479/335381.m3u8
+#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="PPV | UFC",PPV EVENT 05: Fight Club Rush 32 (12.5 12:00 PM ET)
+http://nocable.cc:8080/live/s5pPNV/514479/335382.m3u8
+#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="PPV | UFC",PPV EVENT 06: PRELIMS Cage Warriors 216 (12.5 1:30 PM ET)
+http://nocable.cc:8080/live/s5pPNV/514479/335383.m3u8
+#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="PPV | UFC",PPV EVENT 07: Cage Warriors 216 (12.5 3:30 PM ET)
+http://nocable.cc:8080/live/s5pPNV/514479/335384.m3u8
+#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="PPV | UFC",PPV EVENT 08: BKB 62 Ortiz vs. Duran Jr (12.5 9:00 PM ET)
+http://nocable.cc:8080/live/s5pPNV/514479/335385.m3u8
+#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="PPV | UFC",PPV EVENT 09: Benavidez vs Cieslak (12.5 6:00 PM ET)
+http://nocable.cc:8080/live/s5pPNV/514479/335386.m3u8
+#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="PPV | UFC",PPV EVENT 10: Benavidez vs Cieslak (12.5 6:00 PM ET)
+http://nocable.cc:8080/live/s5pPNV/514479/335387.m3u8
+#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="PPV | UFC",PPV EVENT 11: PRELIMS Walker vs. Rocha (12.5 12:00 PM ET)
+http://nocable.cc:8080/live/s5pPNV/514479/335388.m3u8
+#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="PPV | UFC",PPV EVENT 12: Walker vs. Rocha (12.5 2:00 PM ET)
+http://nocable.cc:8080/live/s5pPNV/514479/335389.m3u8
+#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="PPV | UFC",PPV EVENT 13: OKTAGON 99 Aras vs. Flores (12.5 11:45 AM ET)
+http://nocable.cc:8080/live/s5pPNV/514479/335390.m3u8
+#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="PPV | UFC",PPV EVENT 14: Senshi 34 (12.5 12:00 PM ET)
+http://nocable.cc:8080/live/s5pPNV/514479/335391.m3u8
+#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="PPV | UFC",PPV EVENT 15: Bushido 106 (12.5 1:00 PM ET)
+http://nocable.cc:8080/live/s5pPNV/514479/335392.m3u8
+#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="PPV | UFC",PPV EVENT 16: Oktagon Roma 30 Years (12.5 2:50 PM ET)
+http://nocable.cc:8080/live/s5pPNV/514479/335393.m3u8
+#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="PPV | UFC",PPV EVENT 17: Millbridge Speedway (12.5 1:00 PM ET)
+http://nocable.cc:8080/live/s5pPNV/514479/335394.m3u8
+#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NCAAF",NCAAF 01 Wake Forest vs Miami 12PM
+http://nocable.cc:8080/live/s5pPNV/514479/335395.m3u8
+#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NCAAF",NCAAF 02 Toledo vs Buffalo 12PM
+http://nocable.cc:8080/live/s5pPNV/514479/335396.m3u8
+#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NCAAF",NCAAF 03 Alabama A&M @ Prairie View A&M 12PM
+http://nocable.cc:8080/live/s5pPNV/514479/335397.m3u8
+#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NCAAF",NCAAF 04 Texas vs Georgia 4pm
+http://nocable.cc:8080/live/s5pPNV/514479/335398.m3u8
+#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NCAAF",NCAAF 05 Indiana vs UCLA 8PM
+http://nocable.cc:8080/live/s5pPNV/514479/335399.m3u8
+#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NCAAF",NCAAF 06 North Texas @ UTSA 8PM
+http://nocable.cc:8080/live/s5pPNV/514479/335400.m3u8
+#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NCAAF",NCAAF 07 Northern Arizona @ South Dakota 10PM
+http://nocable.cc:8080/live/s5pPNV/514479/335401.m3u8
+#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NBA",USA NBA 01: Boston Celtics vs Detroit Pistons @ 07:30 PM EST
+http://nocable.cc:8080/live/s5pPNV/514479/335402.m3u8
+#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NBA",USA NBA 02: Memphis Grizzlies vs Portland Trail Blazers @ 10:00 PM EST
+http://nocable.cc:8080/live/s5pPNV/514479/335403.m3u8
+#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NBA",NBA 01:CELTICS @ PISTONS
+http://nocable.cc:8080/live/s5pPNV/514479/335404.m3u8
+#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NBA",NBA 02:GRIZZLIES @ TRIAL BLAZERS
+http://nocable.cc:8080/live/s5pPNV/514479/335405.m3u8
+#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NHL",USA NHL 01: 
+http://nocable.cc:8080/live/s5pPNV/514479/335406.m3u8
+#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NHL",USA NHL 02: 
+http://nocable.cc:8080/live/s5pPNV/514479/335407.m3u8
+#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NHL",USA NHL 03: FLA VS MTL (RDS Feed ) @ 1:00 pm
+http://nocable.cc:8080/live/s5pPNV/514479/335408.m3u8
+#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NHL",USA NHL 04: WSH VS CGY (SN Feed ) @ 3:30 pm
+http://nocable.cc:8080/live/s5pPNV/514479/335409.m3u8
+#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NHL",USA Real NHL 05: EDM VS ANA (SN Feed ) @ 10:00 pm
+http://nocable.cc:8080/live/s5pPNV/514479/335410.m3u8
+#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NHL",USA NHL 06: Tampa Bay Lightning  vs  Ottawa Senators
+http://nocable.cc:8080/live/s5pPNV/514479/335411.m3u8
+#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NHL",USA NHL 07: 	Toronto Maple Leafs  vs  Carolina Hurricanes
+http://nocable.cc:8080/live/s5pPNV/514479/335412.m3u8
+#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NHL",USA NHL 08: 	 Colorado Avalanche  vs  New York Rangers
+http://nocable.cc:8080/live/s5pPNV/514479/335413.m3u8
+#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NHL",USA NHL 09: 	 Philadelphia Flyers  vs  Minnesota Wild
+http://nocable.cc:8080/live/s5pPNV/514479/335414.m3u8
+#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NHL",USA NHL 10: TOR VS CAR (SN Feed ) @ 7:00 pm
+http://nocable.cc:8080/live/s5pPNV/514479/335415.m3u8
+#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NHL",USA NHL 11: Utah Mammoth  vs  Los Angeles Kings
+http://nocable.cc:8080/live/s5pPNV/514479/335416.m3u8
+#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NHL",USA NHL 12: WPG VS VGK (NHLN Feed ) @ 7:00 pm
+http://nocable.cc:8080/live/s5pPNV/514479/335417.m3u8
+#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NHL",USA NHL 13: PHI VS MIN (NBCSP Feed ) @ 8:00 pm
+http://nocable.cc:8080/live/s5pPNV/514479/335418.m3u8
+#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NHL",USA NHL 14: DAL VS VAN (SN Feed ) @ 10:00 pm
+http://nocable.cc:8080/live/s5pPNV/514479/335419.m3u8
+#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NHL",USA NHL 15: DAL VS VAN (TVAS Feed ) @ 10:00 pm
+http://nocable.cc:8080/live/s5pPNV/514479/335420.m3u8
+#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NHL",USA NHL 16: Columbus Blue Jackets vs Nashville Predators @ 02:00 PM EST
+http://nocable.cc:8080/live/s5pPNV/514479/335421.m3u8
+#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NHL",USA NHL 17: New Jersey Devils vs Pittsburgh Penguins @ 03:00 PM EST
+http://nocable.cc:8080/live/s5pPNV/514479/335422.m3u8
+#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NHL",USA NHL 18: Utah Mammoth vs Los Angeles Kings @ 10:00 PM EST
+http://nocable.cc:8080/live/s5pPNV/514479/335423.m3u8
