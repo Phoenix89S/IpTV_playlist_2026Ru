@@ -705,7 +705,7 @@ http://nocable.cc:8080/live/s5pPNV/514479/53692.m3u8
 http://nocable.cc:8080/live/s5pPNV/514479/53686.m3u8
 #EXTINF:-1 tvg-id="investigationdiscovery.uk" tvg-logo="" group-title="UK UNITED KINGDOM",UK-Investigation Discovery
 http://nocable.cc:8080/live/s5pPNV/514479/53687.m3u8
-#EXTINF:-1 tvg-id="itv1anglia.uk" tvg-logo="" group-title="UK UNITED KINGDOM",UK-ITV
+#EXTINF:-1 tvg-id="itv1anglia.uk" tvg-logo="" group-title="UK UNITED KINGDOM",UK-ITV 1
 http://nocable.cc:8080/live/s5pPNV/514479/53651.m3u8
 #EXTINF:-1 tvg-id="itv3.uk" tvg-logo="" group-title="UK UNITED KINGDOM",UK-ITV 3
 http://nocable.cc:8080/live/s5pPNV/514479/53665.m3u8
@@ -103269,37 +103269,9 @@ http://nocable.cc:8080/live/s5pPNV/514479/335309.m3u8
 http://nocable.cc:8080/live/s5pPNV/514479/335310.m3u8
 #EXTINF:-1 tvg-id="None" tvg-logo="" group-title="Christmas",US XMAS Christmas Plus 
 http://nocable.cc:8080/live/s5pPNV/514479/335313.m3u8
-#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NBA",USA NBA 01: Boston Celtics vs Atlanta Hawks @ 07:00 PM EST
-http://nocable.cc:8080/live/s5pPNV/514479/335458.m3u8
-#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NBA",USA NBA 02: San Antonio Spurs vs Memphis Grizzlies @ 09:30 PM EST
-http://nocable.cc:8080/live/s5pPNV/514479/335459.m3u8
-#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NBA",NBA 01:CELTICS @ HAWKS
-http://nocable.cc:8080/live/s5pPNV/514479/335460.m3u8
-#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NBA",NBA 02:SPURS @ GRIZZLIES
-http://nocable.cc:8080/live/s5pPNV/514479/335461.m3u8
-#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NHL",USA NHL 01: VGK VS MTL (RDS Feed ) @ 7:00 pm
-http://nocable.cc:8080/live/s5pPNV/514479/335462.m3u8
-#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NHL",USA NHL 02: BOS VS FLA (SN Feed ) @ 7:00 pm
-http://nocable.cc:8080/live/s5pPNV/514479/335463.m3u8
-#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NHL",USA NHL 03: BOS VS FLA (NESN Feed ) @ 7:00 pm
-http://nocable.cc:8080/live/s5pPNV/514479/335464.m3u8
-#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NHL",USA NHL 04: NYR VS CAR (MSG Feed ) @ 7:00 pm
-http://nocable.cc:8080/live/s5pPNV/514479/335465.m3u8
-#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NHL",USA Real NHL 05: EDM VS ANA (SN Feed ) @ 10:00 pm
-http://nocable.cc:8080/live/s5pPNV/514479/335466.m3u8
-#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NHL",USA NHL 06: CHI VS PIT (TVAS Feed ) @ 7:30 pm
-http://nocable.cc:8080/live/s5pPNV/514479/335467.m3u8
-#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NHL",USA NHL 07: NSH VS CGY (SNW Feed ) @ 8:00 pm
-http://nocable.cc:8080/live/s5pPNV/514479/335468.m3u8
-#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NHL",USA NHL 08: EDM VS MIN (SN1 Feed ) @ 8:00 pm
-http://nocable.cc:8080/live/s5pPNV/514479/335469.m3u8
-#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NHL",USA NHL 09: SEA VS SJS (SN Feed ) @ 10:00 pm
-http://nocable.cc:8080/live/s5pPNV/514479/335470.m3u8
-#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NHL",USA NHL 10: SEA VS SJS (NBCSCA Feed ) @ 10:00 pm
-http://nocable.cc:8080/live/s5pPNV/514479/335471.m3u8
-#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NHL",USA NHL 11: Anaheim Ducks vs Ottawa Senators @ 07:00 PM EST
-http://nocable.cc:8080/live/s5pPNV/514479/335472.m3u8
-#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NHL",USA NHL 12: Vegas Golden Knights vs Montreal Canadiens @ 07:00 PM EST
-http://nocable.cc:8080/live/s5pPNV/514479/335473.m3u8
-#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NHL",USA NHL 13: Colorado Avalanche vs St. Louis Blues @ 08:00 PM EST
-http://nocable.cc:8080/live/s5pPNV/514479/335474.m3u8
+#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NHL",USA NHL 01:  Detroit Red Wings  vs  New Jersey Devils
+http://nocable.cc:8080/live/s5pPNV/514479/335479.m3u8
+#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NHL",USA NHL 02: Toronto Maple Leafs  vs  Dallas Stars
+http://nocable.cc:8080/live/s5pPNV/514479/335480.m3u8
+#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NHL",USA NHL 03: San Jose Sharks  vs  Los Angeles Kings
+http://nocable.cc:8080/live/s5pPNV/514479/335481.m3u8
