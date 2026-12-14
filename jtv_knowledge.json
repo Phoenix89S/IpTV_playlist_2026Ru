@@ -1,6 +1,6 @@
 {
   "source": "eppg_provider",
-  "total": 590,
+  "total": 587,
   "items": [
     {
       "raw_name": "Первый_Крымский",
@@ -47,6 +47,12 @@
     {
       "raw_name": "Евроновости",
       "alias": "евроновости",
+      "confidence": 0.95,
+      "source": "eppg_legacy"
+    },
+    {
+      "raw_name": "HITV",
+      "alias": "hitv",
       "confidence": 0.95,
       "source": "eppg_legacy"
     },
@@ -603,12 +609,6 @@
       "source": "eppg_legacy"
     },
     {
-      "raw_name": "Губерния_33",
-      "alias": "губерния_33",
-      "confidence": 0.95,
-      "source": "eppg_legacy"
-    },
-    {
       "raw_name": "49_канал",
       "alias": "49_канал",
       "confidence": 0.95,
@@ -641,12 +641,6 @@
     {
       "raw_name": "HOME_4K",
       "alias": "home_4k",
-      "confidence": 0.95,
-      "source": "eppg_legacy"
-    },
-    {
-      "raw_name": "Россия_1_(дубль__7)",
-      "alias": "россия_1_(дубль__7)",
       "confidence": 0.95,
       "source": "eppg_legacy"
     },
@@ -713,12 +707,6 @@
     {
       "raw_name": "BRiDGE_TV_Шлягер",
       "alias": "bridge_tv_шлягер",
-      "confidence": 0.95,
-      "source": "eppg_legacy"
-    },
-    {
-      "raw_name": "Теледом",
-      "alias": "теледом",
       "confidence": 0.95,
       "source": "eppg_legacy"
     },
@@ -821,12 +809,6 @@
     {
       "raw_name": "viju_TV1000",
       "alias": "viju_tv1000",
-      "confidence": 0.95,
-      "source": "eppg_legacy"
-    },
-    {
-      "raw_name": "Новгородское_Областное_телевидение",
-      "alias": "новгородское_областное_телевидение",
       "confidence": 0.95,
       "source": "eppg_legacy"
     },
@@ -1113,12 +1095,6 @@
       "source": "eppg_legacy"
     },
     {
-      "raw_name": "НВК_САХА",
-      "alias": "нвк_саха",
-      "confidence": 0.95,
-      "source": "eppg_legacy"
-    },
-    {
       "raw_name": "Афонтово",
       "alias": "афонтово",
       "confidence": 0.95,
@@ -1245,6 +1221,12 @@
       "source": "eppg_legacy"
     },
     {
+      "raw_name": "Lietuvos_ryto_televizija",
+      "alias": "lietuvos_ryto_televizija",
+      "confidence": 0.95,
+      "source": "eppg_legacy"
+    },
+    {
       "raw_name": "Первый_канал",
       "alias": "первый_канал",
       "confidence": 0.95,
@@ -1365,6 +1347,12 @@
       "source": "eppg_legacy"
     },
     {
+      "raw_name": "TCM",
+      "alias": "tcm",
+      "confidence": 0.95,
+      "source": "eppg_legacy"
+    },
+    {
       "raw_name": "Приключения_HD",
       "alias": "приключения_hd",
       "confidence": 0.95,
@@ -1461,8 +1449,20 @@
       "source": "eppg_legacy"
     },
     {
+      "raw_name": "Охотник_и_Рыболов_Int",
+      "alias": "охотник_и_рыболов_int",
+      "confidence": 0.95,
+      "source": "eppg_legacy"
+    },
+    {
       "raw_name": "Пятый_International_",
       "alias": "пятый_international_",
+      "confidence": 0.95,
+      "source": "eppg_legacy"
+    },
+    {
+      "raw_name": "ProSieben",
+      "alias": "prosieben",
       "confidence": 0.95,
       "source": "eppg_legacy"
     },
@@ -1493,12 +1493,6 @@
     {
       "raw_name": "BTV",
       "alias": "btv",
-      "confidence": 0.95,
-      "source": "eppg_legacy"
-    },
-    {
-      "raw_name": "ОТВ_(Челябинск)",
-      "alias": "отв_(челябинск)",
       "confidence": 0.95,
       "source": "eppg_legacy"
     },
@@ -1569,6 +1563,12 @@
       "source": "eppg_legacy"
     },
     {
+      "raw_name": "Vox",
+      "alias": "vox",
+      "confidence": 0.95,
+      "source": "eppg_legacy"
+    },
+    {
       "raw_name": "Мультимузыка",
       "alias": "мультимузыка",
       "confidence": 0.95,
@@ -1595,12 +1595,6 @@
     {
       "raw_name": "Russia_Today",
       "alias": "russia_today",
-      "confidence": 0.95,
-      "source": "eppg_legacy"
-    },
-    {
-      "raw_name": "Россия_1_(дубль_2)",
-      "alias": "россия_1_(дубль_2)",
       "confidence": 0.95,
       "source": "eppg_legacy"
     },
@@ -1673,12 +1667,6 @@
     {
       "raw_name": "Спас_ТВ",
       "alias": "спас_тв",
-      "confidence": 0.95,
-      "source": "eppg_legacy"
-    },
-    {
-      "raw_name": "ТВК6",
-      "alias": "твк6",
       "confidence": 0.95,
       "source": "eppg_legacy"
     },
@@ -1757,12 +1745,6 @@
     {
       "raw_name": "Наша_Тема",
       "alias": "наша_тема",
-      "confidence": 0.95,
-      "source": "eppg_legacy"
-    },
-    {
-      "raw_name": "Енисей_регион",
-      "alias": "енисей_регион",
       "confidence": 0.95,
       "source": "eppg_legacy"
     },
@@ -1865,6 +1847,12 @@
     {
       "raw_name": "TV_BRICS",
       "alias": "tv_brics",
+      "confidence": 0.95,
+      "source": "eppg_legacy"
+    },
+    {
+      "raw_name": "National_Geographic",
+      "alias": "national_geographic",
       "confidence": 0.95,
       "source": "eppg_legacy"
     },
@@ -1985,6 +1973,12 @@
     {
       "raw_name": "MUSIC_Box_TV",
       "alias": "music_box_tv",
+      "confidence": 0.95,
+      "source": "eppg_legacy"
+    },
+    {
+      "raw_name": "Festival_4K",
+      "alias": "festival_4k",
       "confidence": 0.95,
       "source": "eppg_legacy"
     },
@@ -2289,6 +2283,12 @@
       "source": "eppg_legacy"
     },
     {
+      "raw_name": "Noise",
+      "alias": "noise",
+      "confidence": 0.95,
+      "source": "eppg_legacy"
+    },
+    {
       "raw_name": "KINO24",
       "alias": "kino24",
       "confidence": 0.95,
@@ -2415,6 +2415,12 @@
       "source": "eppg_legacy"
     },
     {
+      "raw_name": "Sky_Atlantic",
+      "alias": "sky_atlantic",
+      "confidence": 0.95,
+      "source": "eppg_legacy"
+    },
+    {
       "raw_name": "Gulli_Girl",
       "alias": "gulli_girl",
       "confidence": 0.95,
@@ -2463,6 +2469,12 @@
       "source": "eppg_legacy"
     },
     {
+      "raw_name": "Eurosport_4K",
+      "alias": "eurosport_4k",
+      "confidence": 0.95,
+      "source": "eppg_legacy"
+    },
+    {
       "raw_name": "Звезда",
       "alias": "звезда",
       "confidence": 0.95,
@@ -2483,12 +2495,6 @@
     {
       "raw_name": "Русский_Иллюзион",
       "alias": "русский_иллюзион",
-      "confidence": 0.95,
-      "source": "eppg_legacy"
-    },
-    {
-      "raw_name": "Алматы",
-      "alias": "алматы",
       "confidence": 0.95,
       "source": "eppg_legacy"
     },
@@ -2733,14 +2739,14 @@
       "source": "eppg_legacy"
     },
     {
-      "raw_name": "Родное_кино",
-      "alias": "родное_кино",
+      "raw_name": "Riga_TV24",
+      "alias": "riga_tv24",
       "confidence": 0.95,
       "source": "eppg_legacy"
     },
     {
-      "raw_name": "31_канал",
-      "alias": "31_канал",
+      "raw_name": "Родное_кино",
+      "alias": "родное_кино",
       "confidence": 0.95,
       "source": "eppg_legacy"
     },
@@ -2753,6 +2759,12 @@
     {
       "raw_name": "Наше",
       "alias": "наше",
+      "confidence": 0.95,
+      "source": "eppg_legacy"
+    },
+    {
+      "raw_name": "ZDF",
+      "alias": "zdf",
       "confidence": 0.95,
       "source": "eppg_legacy"
     },
@@ -2825,12 +2837,6 @@
     {
       "raw_name": "НТВ_(_7)",
       "alias": "нтв_(_7)",
-      "confidence": 0.95,
-      "source": "eppg_legacy"
-    },
-    {
-      "raw_name": "Городской_(Рязань)",
-      "alias": "городской_(рязань)",
       "confidence": 0.95,
       "source": "eppg_legacy"
     },
@@ -3039,6 +3045,12 @@
       "source": "eppg_legacy"
     },
     {
+      "raw_name": "Sky_Cinema_Family",
+      "alias": "sky_cinema_family",
+      "confidence": 0.95,
+      "source": "eppg_legacy"
+    },
+    {
       "raw_name": "BBC_Two",
       "alias": "bbc_two",
       "confidence": 0.95,
@@ -3047,12 +3059,6 @@
     {
       "raw_name": "Эхо_TV",
       "alias": "эхо_tv",
-      "confidence": 0.95,
-      "source": "eppg_legacy"
-    },
-    {
-      "raw_name": "Спорт_1_(Украина)",
-      "alias": "спорт_1_(украина)",
       "confidence": 0.95,
       "source": "eppg_legacy"
     },
@@ -3135,12 +3141,6 @@
       "source": "eppg_legacy"
     },
     {
-      "raw_name": "Shot_TV",
-      "alias": "shot_tv",
-      "confidence": 0.95,
-      "source": "eppg_legacy"
-    },
-    {
       "raw_name": "Quadro",
       "alias": "quadro",
       "confidence": 0.95,
@@ -3161,12 +3161,6 @@
     {
       "raw_name": "Star_Cinema",
       "alias": "star_cinema",
-      "confidence": 0.95,
-      "source": "eppg_legacy"
-    },
-    {
-      "raw_name": "PRO_Business",
-      "alias": "pro_business",
       "confidence": 0.95,
       "source": "eppg_legacy"
     },
@@ -3237,18 +3231,6 @@
       "source": "eppg_legacy"
     },
     {
-      "raw_name": "Первый_Тульский",
-      "alias": "первый_тульский",
-      "confidence": 0.95,
-      "source": "eppg_legacy"
-    },
-    {
-      "raw_name": "7_канал_Красноярск",
-      "alias": "7_канал_красноярск",
-      "confidence": 0.95,
-      "source": "eppg_legacy"
-    },
-    {
       "raw_name": "Центральное_телевидение",
       "alias": "центральное_телевидение",
       "confidence": 0.95,
@@ -3281,6 +3263,12 @@
     {
       "raw_name": "Big_Planet_HD",
       "alias": "big_planet_hd",
+      "confidence": 0.95,
+      "source": "eppg_legacy"
+    },
+    {
+      "raw_name": "BT_Sport_1",
+      "alias": "bt_sport_1",
       "confidence": 0.95,
       "source": "eppg_legacy"
     },
@@ -3515,12 +3503,6 @@
     {
       "raw_name": "Глазами_туриста",
       "alias": "глазами_туриста",
-      "confidence": 0.95,
-      "source": "eppg_legacy"
-    },
-    {
-      "raw_name": "НТВ-Мир",
-      "alias": "нтв-мир",
       "confidence": 0.95,
       "source": "eppg_legacy"
     },
