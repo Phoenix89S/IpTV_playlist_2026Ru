@@ -12043,7 +12043,7 @@ http://nocable.cc:8080/live/s5pPNV/514479/188776.m3u8
 http://nocable.cc:8080/live/s5pPNV/514479/188777.m3u8
 #EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NFL",USA | NFL REDZONE 3
 http://nocable.cc:8080/live/s5pPNV/514479/208830.m3u8
-#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NFL",NFL 00: Seattle Seahawks  vs  Philadelphia Eagles
+#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NFL",NFL 00: 
 http://nocable.cc:8080/live/s5pPNV/514479/208896.m3u8
 #EXTINF:-1 tvg-id="None" tvg-logo="" group-title="Sports Fanatic's ",US (LN) HBCU Go
 http://nocable.cc:8080/live/s5pPNV/514479/209775.m3u8
@@ -12117,7 +12117,7 @@ http://nocable.cc:8080/live/s5pPNV/514479/224556.m3u8
 http://nocable.cc:8080/live/s5pPNV/514479/224557.m3u8
 #EXTINF:-1 tvg-id="my17wphl.us" tvg-logo="" group-title="USA | NEWS | REGIONALS ",US PHL17 (WPHL-TV) Philadelphia 
 http://nocable.cc:8080/live/s5pPNV/514479/224582.m3u8
-#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NFL",NFL 01: Seattle Seahawks  vs  Philadelphia Eagles
+#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NFL",NFL 01: 
 http://nocable.cc:8080/live/s5pPNV/514479/252010.m3u8
 #EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NFL",NFL 02: Chicago Bears  vs  Buffalo Bills
 http://nocable.cc:8080/live/s5pPNV/514479/252011.m3u8
@@ -101481,14 +101481,12 @@ http://nocable.cc:8080/live/s5pPNV/514479/324429.m3u8
 http://nocable.cc:8080/live/s5pPNV/514479/324430.m3u8
 #EXTINF:-1 tvg-id="None" tvg-logo="" group-title="USA | NEWS | REGIONALS ",CA | Los Angeles | ABC (KABC)
 http://nocable.cc:8080/live/s5pPNV/514479/324431.m3u8
-#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="USA | NEWS | REGIONALS ",CA | Los Angeles | CBS (KCBS)
+#EXTINF:-1 tvg-id="cbs2kcbs.us" tvg-logo="" group-title="USA | NEWS | REGIONALS ",CA | Los Angeles | CBS (KCBS)
 http://nocable.cc:8080/live/s5pPNV/514479/324432.m3u8
 #EXTINF:-1 tvg-id="None" tvg-logo="" group-title="USA | NEWS | REGIONALS ",CA | Los Angeles | FOX (KTTV)
 http://nocable.cc:8080/live/s5pPNV/514479/324433.m3u8
 #EXTINF:-1 tvg-id="None" tvg-logo="" group-title="USA | NEWS | REGIONALS ",CA | Los Angeles | NBC (KNBC)
 http://nocable.cc:8080/live/s5pPNV/514479/324434.m3u8
-#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="USA | NEWS | REGIONALS ",CA | Los Angeles | NBC (KNBC)
-http://nocable.cc:8080/live/s5pPNV/514479/324435.m3u8
 #EXTINF:-1 tvg-id="None" tvg-logo="" group-title="USA | NEWS | REGIONALS ",CA | Oakland | FOX (KTVU)
 http://nocable.cc:8080/live/s5pPNV/514479/324436.m3u8
 #EXTINF:-1 tvg-id="None" tvg-logo="" group-title="USA | NEWS | REGIONALS ",CA | Palm Springs | NBC (KMIR)
@@ -103251,136 +103249,50 @@ http://nocable.cc:8080/live/s5pPNV/514479/335309.m3u8
 http://nocable.cc:8080/live/s5pPNV/514479/335310.m3u8
 #EXTINF:-1 tvg-id="None" tvg-logo="" group-title="Christmas",US XMAS Christmas Plus 
 http://nocable.cc:8080/live/s5pPNV/514479/335313.m3u8
-#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NCAAF",NCAAF 01 Mercer @ Montana State 9PM
-http://nocable.cc:8080/live/s5pPNV/514479/335587.m3u8
 #EXTINF:-1 tvg-id="None" tvg-logo="" group-title="Christmas",US (FD) Christmas Plus
 http://nocable.cc:8080/live/s5pPNV/514479/335620.m3u8
 #EXTINF:-1 tvg-id="None" tvg-logo="" group-title="Christmas",US (FD) Holiday Yule Log
 http://nocable.cc:8080/live/s5pPNV/514479/335621.m3u8
-#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="PPV | UFC",PPV EVENT 01: PRELIMS DeMoor vs. Arlovski (12.18 5:00 PM ET)
-http://nocable.cc:8080/live/s5pPNV/514479/335881.m3u8
-#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="PPV | UFC",PPV EVENT 02: DeMoor vs. Arlovski (12.18 8:00 PM ET)
-http://nocable.cc:8080/live/s5pPNV/514479/335882.m3u8
-#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="PPV | UFC",PPV EVENT 03: Inka MMA 64 (10.18 11:00 PM ET)
-http://nocable.cc:8080/live/s5pPNV/514479/335883.m3u8
-#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="PPV | UFC",PPV EVENT 04: ONE Fight Night 50 Bravo vs. Kouyate (10.18 9:00 PM ET)
-http://nocable.cc:8080/live/s5pPNV/514479/335884.m3u8
-#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="PPV | UFC",PPV EVENT 05: GFL Miami Monsters vs. Buenos Aires Gauchos (12.18 7:00 PM ET)
-http://nocable.cc:8080/live/s5pPNV/514479/335885.m3u8
-#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NCAAF",NCAAF 02 Cincinnati vs Alabama 230PM
-http://nocable.cc:8080/live/s5pPNV/514479/335886.m3u8
-#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NCAAF",NCAAF 03 Indiana @ BYU 8PM
-http://nocable.cc:8080/live/s5pPNV/514479/335887.m3u8
-#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NBA",USA NBA 01: Golden State Warriors vs Toronto Raptors @ 07:00 PM EST
+#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NBA",USA NBA 01: 
 http://nocable.cc:8080/live/s5pPNV/514479/335888.m3u8
-#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NBA",USA NBA 02: New York Knicks vs Washington Wizards @ 07:00 PM EST
+#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NBA",USA NBA 02: Orlando Magic  vs  Atlanta Hawks
 http://nocable.cc:8080/live/s5pPNV/514479/335889.m3u8
-#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NBA",USA NBA 03: Oklahoma City Thunder vs Charlotte Hornets @ 07:00 PM EST
+#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NBA",USA NBA 03: Chicago Bulls  vs  Dallas Mavericks
 http://nocable.cc:8080/live/s5pPNV/514479/335890.m3u8
-#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NBA",USA NBA 04: Cleveland Cavaliers vs Detroit Pistons @ 07:30 PM EST
+#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NBA",USA NBA 04: 	Los Angeles Lakers  vs  Denver Nuggets
 http://nocable.cc:8080/live/s5pPNV/514479/335891.m3u8
-#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NBA",USA NBA 05: Orlando Magic vs Brooklyn Nets @ 07:30 PM EST
+#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NBA",USA NBA 05: 
 http://nocable.cc:8080/live/s5pPNV/514479/335892.m3u8
-#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NBA",USA NBA 06: Utah Jazz vs Boston Celtics @ 07:30 PM EST
+#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NBA",USA NBA 06: 
 http://nocable.cc:8080/live/s5pPNV/514479/335893.m3u8
-#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NBA",USA NBA 07: Chicago Bulls vs San Antonio Spurs @ 08:00 PM EST
+#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NBA",USA NBA 07: 
 http://nocable.cc:8080/live/s5pPNV/514479/335894.m3u8
-#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NBA",USA NBA 08: Sacramento Kings vs New Orleans Pelicans @ 08:00 PM EST
+#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NBA",USA NBA 08: 
 http://nocable.cc:8080/live/s5pPNV/514479/335895.m3u8
-#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NBA",USA NBA 09: Los Angeles Lakers vs Minnesota Timberwolves @ 08:00 PM EST
+#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NBA",USA NBA 09: 
 http://nocable.cc:8080/live/s5pPNV/514479/335896.m3u8
-#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NBA",USA NBA 10: Phoenix Suns vs Milwaukee Bucks @ 08:00 PM EST
+#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NBA",USA NBA 10: 
 http://nocable.cc:8080/live/s5pPNV/514479/335897.m3u8
-#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NBA",USA NBA 11: Houston Rockets vs Memphis Grizzlies @ 08:00 PM EST
+#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NBA",USA NBA 11:
 http://nocable.cc:8080/live/s5pPNV/514479/335898.m3u8
-#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NBA",USA NBA 12: Los Angeles Clippers vs Miami Heat @ 08:00 PM EST
+#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NBA",USA NBA 12: 
 http://nocable.cc:8080/live/s5pPNV/514479/335899.m3u8
-#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NHL",USA NHL 01: Carolina Hurricanes  vs  Colorado Avalanche
+#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NHL",USA NHL 01: 
 http://nocable.cc:8080/live/s5pPNV/514479/335900.m3u8
-#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NHL",USA NHL 02: Seattle Kraken vs Pittsburgh Penguins @ 07:00 PM EST
+#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NHL",USA NHL 02:
 http://nocable.cc:8080/live/s5pPNV/514479/335901.m3u8
-#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NHL",USA NHL 03: Detroit Red Wings vs Philadelphia Flyers @ 07:00 PM EST
+#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NHL",USA NHL 03: 
 http://nocable.cc:8080/live/s5pPNV/514479/335902.m3u8
-#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NHL",USA NHL 04: Nashville Predators vs New York Rangers @ 07:00 PM EST
+#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NHL",USA NHL 04: Tampa Bay Lightning  vs  Toronto Maple Leafs
 http://nocable.cc:8080/live/s5pPNV/514479/335903.m3u8
-#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NHL",USA Real NHL 05: Montreal Canadiens  vs  Buffalo Sabres
+#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NHL",USA Real NHL 05: St. Louis Blues  vs  Washington Capitals
 http://nocable.cc:8080/live/s5pPNV/514479/335904.m3u8
-#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NHL",USA NHL 06: Anaheim Ducks vs Minnesota Wild @ 08:00 PM EST
+#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NHL",USA NHL 06:  Montreal Canadiens  vs  Minnesota Wild
 http://nocable.cc:8080/live/s5pPNV/514479/335905.m3u8
-#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NHL",USA NHL 07: Carolina Hurricanes vs Colorado Avalanche @ 09:00 PM EST
+#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NHL",USA NHL 07: Dallas Stars  vs  Winnipeg Jets
 http://nocable.cc:8080/live/s5pPNV/514479/335906.m3u8
-#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NHL",USA NHL 08: New York Islanders  vs  Vegas Golden Knights
+#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NHL",USA NHL 08: 	 San Jose Sharks  vs  Vancouver Canucks
 http://nocable.cc:8080/live/s5pPNV/514479/335907.m3u8
-#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NCAAB",NCAAB 01: Penn State-Shenango vs. Youngstown State @ 18 Dec 11:00 AM ET
-http://nocable.cc:8080/live/s5pPNV/514479/335908.m3u8
-#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NCAAB",NCAAB 02: Charlotte vs. UIC @ 18 Dec 12:00 PM ET
-http://nocable.cc:8080/live/s5pPNV/514479/335909.m3u8
-#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NCAAB",NCAAB 03: Piedmont vs. Charleston Southern @ 18 Dec 02:00 PM ET
-http://nocable.cc:8080/live/s5pPNV/514479/335910.m3u8
-#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NCAAB",NCAAB 04: Southern Indiana vs. #8 Vanderbilt @ 18 Dec 05:00 PM ET
-http://nocable.cc:8080/live/s5pPNV/514479/335911.m3u8
-#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NCAAB",NCAAB 05: Grand Canyon vs. #7 Florida @ 18 Dec 06:00 PM ET
-http://nocable.cc:8080/live/s5pPNV/514479/335912.m3u8
-#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NCAAB",NCAAB 06: Toccoa Falls vs. Gardner-Webb @ 18 Dec 06:00 PM ET
-http://nocable.cc:8080/live/s5pPNV/514479/335913.m3u8
-#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NCAAB",NCAAB 07: Binghamton vs. Niagara @ 18 Dec 06:30 PM ET
-http://nocable.cc:8080/live/s5pPNV/514479/335914.m3u8
-#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NCAAB",NCAAB 08: Great Lakes Christian vs. Western Michigan @ 18 Dec 07:00 PM ET
-http://nocable.cc:8080/live/s5pPNV/514479/335915.m3u8
-#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NCAAB",NCAAB 09: Fairleigh Dickinson vs. Loyola Maryland @ 18 Dec 07:00 PM ET
-http://nocable.cc:8080/live/s5pPNV/514479/335916.m3u8
-#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NCAAB",NCAAB 10: South Dakota State vs. Eastern Kentucky @ 18 Dec 07:00 PM ET
-http://nocable.cc:8080/live/s5pPNV/514479/335917.m3u8
-#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NCAAB",NCAAB 11: William & Mary vs. Richmond @ 18 Dec 07:00 PM ET
-http://nocable.cc:8080/live/s5pPNV/514479/335918.m3u8
-#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NCAAB",NCAAB 12: Le Moyne vs. Saint Peter's @ 18 Dec 07:00 PM ET
-http://nocable.cc:8080/live/s5pPNV/514479/335919.m3u8
-#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NCAAB",NCAAB 13: Delaware Valley vs. La Salle @ 18 Dec 07:00 PM ET
-http://nocable.cc:8080/live/s5pPNV/514479/335920.m3u8
-#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NCAAB",NCAAB 14: Georgia State vs. Pittsburgh @ 18 Dec 07:00 PM ET
-http://nocable.cc:8080/live/s5pPNV/514479/335921.m3u8
-#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NCAAB",NCAAB 15: SIU Edwardsville vs. Valparaiso @ 18 Dec 07:00 PM ET
-http://nocable.cc:8080/live/s5pPNV/514479/335922.m3u8
-#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NCAAB",NCAAB 16: Campbell vs. East Carolina @ 18 Dec 07:00 PM ET
-http://nocable.cc:8080/live/s5pPNV/514479/335923.m3u8
-#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NCAAB",NCAAB 17: Immaculata vs. Bucknell @ 18 Dec 07:00 PM ET
-http://nocable.cc:8080/live/s5pPNV/514479/335924.m3u8
-#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NCAAB",NCAAB 18: South Carolina State vs. Wichita State @ 18 Dec 07:30 PM ET
-http://nocable.cc:8080/live/s5pPNV/514479/335925.m3u8
-#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NCAAB",NCAAB 19: Mississippi Valley State vs. Tulane @ 18 Dec 07:30 PM ET
-http://nocable.cc:8080/live/s5pPNV/514479/335926.m3u8
-#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NCAAB",NCAAB 21: High Point vs. #5 LSU @ 18 Dec 08:00 PM ET
-http://nocable.cc:8080/live/s5pPNV/514479/335928.m3u8
-#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NCAAB",NCAAB 22: Belmont vs. Bradley @ 18 Dec 08:00 PM ET
-http://nocable.cc:8080/live/s5pPNV/514479/335929.m3u8
-#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NCAAB",NCAAB 23: Utah Tech vs. UC Riverside @ 18 Dec 08:00 PM ET
-http://nocable.cc:8080/live/s5pPNV/514479/335930.m3u8
-#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NCAAB",NCAAB 24: Little Rock vs. Kansas State @ 18 Dec 08:00 PM ET
-http://nocable.cc:8080/live/s5pPNV/514479/335931.m3u8
-#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NCAAB",NCAAB 25: Pepperdine vs. Montana @ 18 Dec 09:00 PM ET
-http://nocable.cc:8080/live/s5pPNV/514479/335932.m3u8
-#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NCAAB",NCAAB 26: Weber State vs. UC Santa Barbara @ 18 Dec 09:00 PM ET
-http://nocable.cc:8080/live/s5pPNV/514479/335933.m3u8
-#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NCAAB",NCAAB 27: Northwest Indian vs. Idaho @ 18 Dec 09:00 PM ET
-http://nocable.cc:8080/live/s5pPNV/514479/335934.m3u8
-#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NCAAB",NCAAB 28: New Mexico vs. UC Irvine @ 18 Dec 10:00 PM ET
-http://nocable.cc:8080/live/s5pPNV/514479/335935.m3u8
-#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NCAAB",NCAAB 29: San JosState vs. Stanford @ 18 Dec 10:00 PM ET
-http://nocable.cc:8080/live/s5pPNV/514479/335936.m3u8
-#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NCAAB",NCAAB 30: Iona vs. Saint Mary's @ 18 Dec 10:00 PM ET
-http://nocable.cc:8080/live/s5pPNV/514479/335937.m3u8
-#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NCAAB",NCAAB 31: Southern vs. Pacific @ 18 Dec 11:00 PM ET
-http://nocable.cc:8080/live/s5pPNV/514479/335938.m3u8
-#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="PPV | UFC",PPV 01 | MMA | ONE Friday Fights 183 | Fri 18th Dec 1:30PM UK/8:30AM ET
-http://nocable.cc:8080/live/s5pPNV/514479/335939.m3u8
-#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="PPV | UFC",PPV 02 | BOXING | DeMoor v Arlovski | Fri 18th Dec 10:00PM UK/5:00PM ET
-http://nocable.cc:8080/live/s5pPNV/514479/335940.m3u8
-#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="PPV | UFC",PPV 03 | WWE | Friday Night Smackdown | Fri 18th Dec 1:00AM UK/8:00PM ET
-http://nocable.cc:8080/live/s5pPNV/514479/335941.m3u8
-#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="PPV | UFC",PPV 04 | MMA | ONE Friday Night 50 | Fri 18th Dec 2:00AM UK/9:00PM ET
-http://nocable.cc:8080/live/s5pPNV/514479/335942.m3u8
-#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="PPV | UFC",PPV 05 | MMA | Inka MMA 64 | Fri 18th Dec 4:00AM UK/11:00PM ET
-http://nocable.cc:8080/live/s5pPNV/514479/335943.m3u8
 #EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NBA",USA | NBA | Atlanta Hawks
 http://nocable.cc:8080/live/s5pPNV/514479/335944.m3u8
 #EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NBA",USA | NBA | Boston Celtics
@@ -103441,3 +103353,23 @@ http://nocable.cc:8080/live/s5pPNV/514479/335971.m3u8
 http://nocable.cc:8080/live/s5pPNV/514479/335972.m3u8
 #EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NBA",USA | NBA | Washington Wizards
 http://nocable.cc:8080/live/s5pPNV/514479/335973.m3u8
+#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="PPV | UFC",PPV EVENT 01: Khyzhniak vs. Kongolo (12.19 8:10 PM ET)
+http://nocable.cc:8080/live/s5pPNV/514479/335974.m3u8
+#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="PPV | UFC",PPV EVENT 02: PRELIMS Cacace vs. Ball (12.19 11:30 AM ET)
+http://nocable.cc:8080/live/s5pPNV/514479/335975.m3u8
+#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="PPV | UFC",PPV EVENT 03: Cacace vs. Ball (12.19 2:00 PM ET)
+http://nocable.cc:8080/live/s5pPNV/514479/335976.m3u8
+#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="PPV | UFC",PPV EVENT 04: FSC 39 London (12.19 2:00 PM ET)
+http://nocable.cc:8080/live/s5pPNV/514479/335977.m3u8
+#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="PPV | UFC",PPV EVENT 05: PRELIMS Haney vs. Paro (12.19 5:45 PM ET)
+http://nocable.cc:8080/live/s5pPNV/514479/335978.m3u8
+#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="PPV | UFC",PPV EVENT 06: Haney vs. Paro (12.19 8:00 PM ET)
+http://nocable.cc:8080/live/s5pPNV/514479/335979.m3u8
+#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="PPV | UFC",PPV EVENT 07: AEW Worlds End (12.19 8:00 PM ET)
+http://nocable.cc:8080/live/s5pPNV/514479/335980.m3u8
+#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="PPV | UFC",PPV EVENT 08: RAF 16 Chimaev vs. Evans (12.19 8:00 PM ET)
+http://nocable.cc:8080/live/s5pPNV/514479/335981.m3u8
+#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="PPV | UFC",PPV EVENT 09: BKB 63 Nelson vs. Montgomery (12.19 8:00 PM ET)
+http://nocable.cc:8080/live/s5pPNV/514479/335982.m3u8
+#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="PPV | UFC",PPV EVENT 10: Cage Fury FC 163 (12.19 9:00 PM ET)
+http://nocable.cc:8080/live/s5pPNV/514479/335983.m3u8
