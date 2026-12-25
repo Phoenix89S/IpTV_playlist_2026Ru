@@ -103285,11 +103285,21 @@ http://nocable.cc:8080/live/s5pPNV/514479/335905.m3u8
 http://nocable.cc:8080/live/s5pPNV/514479/335906.m3u8
 #EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NHL",USA NHL 08: 
 http://nocable.cc:8080/live/s5pPNV/514479/335907.m3u8
-#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="PPV | UFC",PPV EVENT 01: Miller vs. Yoka (12.20 1:00 PM ET)
+#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="PPV | UFC",PPV EVENT 01: PRELIMS Paul vs. Doumbe (12.24 8:00 AM ET)
 http://nocable.cc:8080/live/s5pPNV/514479/335974.m3u8
-#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NBA",USA NBA 13 Dallas Mavericks  vs  Sacramento Kings
+#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NBA",USA NBA 13
 http://nocable.cc:8080/live/s5pPNV/514479/336136.m3u8
-#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NBA",USA NBA 14 Denver Nuggets  vs  Los Angeles Lakers
+#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NBA",USA NBA 14 
 http://nocable.cc:8080/live/s5pPNV/514479/336137.m3u8
-#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NBA",USA NBA 15 Golden State Warriors  vs  Los Angeles Clippers
+#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="NBA",USA NBA 15 
 http://nocable.cc:8080/live/s5pPNV/514479/336138.m3u8
+#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="Christmas",Santa Tracker 1
+http://nocable.cc:8080/live/s5pPNV/514479/336222.m3u8
+#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="Christmas",Santa Tracker 2
+http://nocable.cc:8080/live/s5pPNV/514479/336223.m3u8
+#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="Christmas",Santa Tracker 3
+http://nocable.cc:8080/live/s5pPNV/514479/336224.m3u8
+#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="PPV | UFC",PPV EVENT 02: Paul vs. Doumbe (12.24 2:00 PM ET)
+http://nocable.cc:8080/live/s5pPNV/514479/336225.m3u8
+#EXTINF:-1 tvg-id="None" tvg-logo="" group-title="PPV | UFC",PPV EVENT 03: LBW Paul vs. Doumbe (12.24 2:00 PM ET)
+http://nocable.cc:8080/live/s5pPNV/514479/336226.m3u8
