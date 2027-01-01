@@ -42,6 +42,18 @@
   [ПОТОКИ УЗЛА]
 ------------------------------------------------------------
 
+  [УЗЕЛ] s70378.cdn.ngenix.net
+  [NODE] STATUS=True time=0.7585744857788086
+
+  [ОРИГИНАЛ] https://a3569457567-s70378.cdn.ngenix.net/vip_serial/index.m3u8
+             STATUS=FAIL_M3U8 speed=None
+
+  [АЛЬТЕРНАТИВА] https://cdn.ngenix.net/vip_serial/index.m3u8
+                 STATUS=FAIL_M3U8 speed=None
+
+  [ПОТОКИ УЗЛА]
+------------------------------------------------------------
+
 [КАНАЛ] evrokino
   [УЗЕЛ] s70378.cdn.ngenix.net
   [NODE] STATUS=False time=None
@@ -72,6 +84,18 @@
 
   [УЗЕЛ] s70378.cdn.ngenix.net
   [NODE] STATUS=True time=0.7305338382720947
+
+  [ОРИГИНАЛ] https://a3569457567-s70378.cdn.ngenix.net/evrokino/index.m3u8
+             STATUS=FAIL_M3U8 speed=None
+
+  [АЛЬТЕРНАТИВА] https://cdn.ngenix.net/evrokino/index.m3u8
+                 STATUS=FAIL_M3U8 speed=None
+
+  [ПОТОКИ УЗЛА]
+------------------------------------------------------------
+
+  [УЗЕЛ] s70378.cdn.ngenix.net
+  [NODE] STATUS=True time=0.7804834842681885
 
   [ОРИГИНАЛ] https://a3569457567-s70378.cdn.ngenix.net/evrokino/index.m3u8
              STATUS=FAIL_M3U8 speed=None
@@ -122,6 +146,18 @@
   [ПОТОКИ УЗЛА]
 ------------------------------------------------------------
 
+  [УЗЕЛ] s70378.cdn.ngenix.net
+  [NODE] STATUS=True time=0.7768986225128174
+
+  [ОРИГИНАЛ] https://a3569457567-s70378.cdn.ngenix.net/sony_turbo/index.m3u8
+             STATUS=FAIL_M3U8 speed=None
+
+  [АЛЬТЕРНАТИВА] https://cdn.ngenix.net/sony_turbo/index.m3u8
+                 STATUS=FAIL_M3U8 speed=None
+
+  [ПОТОКИ УЗЛА]
+------------------------------------------------------------
+
 [КАНАЛ] dom_kino_pr
   [УЗЕЛ] s70378.cdn.ngenix.net
   [NODE] STATUS=False time=None
@@ -149,6 +185,18 @@
 
   [УЗЕЛ] s70378.cdn.ngenix.net
   [NODE] STATUS=True time=0.7681951522827148
+
+  [ОРИГИНАЛ] https://a3569457567-s70378.cdn.ngenix.net/dom_kино_pr/index.m3u8
+             STATUS=FAIL_M3U8 speed=None
+
+  [АЛЬТЕРНАТИВА] https://cdn.ngenix.net/dom_kино_pr/index.m3u8
+                 STATUS=FAIL_M3U8 speed=None
+
+  [ПОТОКИ УЗЛА]
+------------------------------------------------------------
+
+  [УЗЕЛ] s70378.cdn.ngenix.net
+  [NODE] STATUS=True time=0.770960807800293
 
   [ОРИГИНАЛ] https://a3569457567-s70378.cdn.ngenix.net/dom_kино_pr/index.m3u8
              STATUS=FAIL_M3U8 speed=None
@@ -199,6 +247,18 @@
   [ПОТОКИ УЗЛА]
 ------------------------------------------------------------
 
+  [УЗЕЛ] s70378.cdn.ngenix.net
+  [NODE] STATUS=True time=0.7686259746551514
+
+  [ОРИГИНАЛ] https://a3569457567-s70378.cdn.ngenix.net/mnogo_tv/index.m3u8
+             STATUS=FAIL_M3U8 speed=None
+
+  [АЛЬТЕРНАТИВА] https://cdn.ngenix.net/mnogo_tv/index.m3u8
+                 STATUS=FAIL_M3U8 speed=None
+
+  [ПОТОКИ УЗЛА]
+------------------------------------------------------------
+
 [КАНАЛ] nashe_novoe
   [УЗЕЛ] s70378.cdn.ngenix.net
   [NODE] STATUS=False time=None
@@ -226,6 +286,18 @@
 
   [УЗЕЛ] s70378.cdn.ngenix.net
   [NODE] STATUS=True time=0.6732189655303955
+
+  [ОРИГИНАЛ] https://a3569457567-s70378.cdn.ngenix.net/nashe_novoe/index.m3u8
+             STATUS=FAIL_M3U8 speed=None
+
+  [АЛЬТЕРНАТИВА] https://cdn.ngenix.net/nashe_novoe/index.m3u8
+                 STATUS=FAIL_M3U8 speed=None
+
+  [ПОТОКИ УЗЛА]
+------------------------------------------------------------
+
+  [УЗЕЛ] s70378.cdn.ngenix.net
+  [NODE] STATUS=True time=0.7800137996673584
 
   [ОРИГИНАЛ] https://a3569457567-s70378.cdn.ngenix.net/nashe_novoe/index.m3u8
              STATUS=FAIL_M3U8 speed=None
@@ -276,6 +348,18 @@
   [ПОТОКИ УЗЛА]
 ------------------------------------------------------------
 
+  [УЗЕЛ] s70378.cdn.ngenix.net
+  [NODE] STATUS=True time=0.7847089767456055
+
+  [ОРИГИНАЛ] https://a3569457567-s70378.cdn.ngenix.net/kinouzhas/index.m3u8
+             STATUS=FAIL_M3U8 speed=None
+
+  [АЛЬТЕРНАТИВА] https://cdn.ngenix.net/kinouzhas/index.m3u8
+                 STATUS=FAIL_M3U8 speed=None
+
+  [ПОТОКИ УЗЛА]
+------------------------------------------------------------
+
 [КАНАЛ] mir_seriala
   [УЗЕЛ] s70378.cdn.ngenix.net
   [NODE] STATUS=False time=None
@@ -306,6 +390,18 @@
 
   [УЗЕЛ] s70378.cdn.ngenix.net
   [NODE] STATUS=True time=0.7421267032623291
+
+  [ОРИГИНАЛ] https://a3569457567-s70378.cdn.ngenix.net/mir_seriala/index.m3u8
+             STATUS=FAIL_M3U8 speed=None
+
+  [АЛЬТЕРНАТИВА] https://cdn.ngenix.net/mir_seriala/index.m3u8
+                 STATUS=FAIL_M3U8 speed=None
+
+  [ПОТОКИ УЗЛА]
+------------------------------------------------------------
+
+  [УЗЕЛ] s70378.cdn.ngenix.net
+  [NODE] STATUS=True time=0.7692396640777588
 
   [ОРИГИНАЛ] https://a3569457567-s70378.cdn.ngenix.net/mir_seriala/index.m3u8
              STATUS=FAIL_M3U8 speed=None
@@ -356,6 +452,18 @@
   [ПОТОКИ УЗЛА]
 ------------------------------------------------------------
 
+  [УЗЕЛ] s70378.cdn.ngenix.net
+  [NODE] STATUS=True time=0.7902224063873291
+
+  [ОРИГИНАЛ] https://a3569457567-s70378.cdn.ngenix.net/kinoklub/index.m3u8
+             STATUS=FAIL_M3U8 speed=None
+
+  [АЛЬТЕРНАТИВА] https://cdn.ngenix.net/kinoklub/index.m3u8
+                 STATUS=FAIL_M3U8 speed=None
+
+  [ПОТОКИ УЗЛА]
+------------------------------------------------------------
+
 [КАНАЛ] hd_life
   [УЗЕЛ] s70378.cdn.ngenix.net
   [NODE] STATUS=False time=None
@@ -396,6 +504,18 @@
   [ПОТОКИ УЗЛА]
 ------------------------------------------------------------
 
+  [УЗЕЛ] s70378.cdn.ngenix.net
+  [NODE] STATUS=True time=0.791607141494751
+
+  [ОРИГИНАЛ] https://a3569457567-s70378.cdn.ngenix.net/hd_life/index.m3u8
+             STATUS=FAIL_M3U8 speed=None
+
+  [АЛЬТЕРНАТИВА] https://cdn.ngenix.net/hd_life/index.m3u8
+                 STATUS=FAIL_M3U8 speed=None
+
+  [ПОТОКИ УЗЛА]
+------------------------------------------------------------
+
 [КАНАЛ] filmbox
   [УЗЕЛ] s70378.cdn.ngenix.net
   [NODE] STATUS=False time=None
@@ -426,6 +546,18 @@
 
   [УЗЕЛ] s70378.cdn.ngenix.net
   [NODE] STATUS=True time=0.7479426860809326
+
+  [ОРИГИНАЛ] https://a3569457567-s70378.cdn.ngenix.net/filmbox/index.m3u8
+             STATUS=FAIL_M3U8 speed=None
+
+  [АЛЬТЕРНАТИВА] https://cdn.ngenix.net/filmbox/index.m3u8
+                 STATUS=FAIL_M3U8 speed=None
+
+  [ПОТОКИ УЗЛА]
+------------------------------------------------------------
+
+  [УЗЕЛ] s70378.cdn.ngenix.net
+  [NODE] STATUS=True time=0.7958760261535645
 
   [ОРИГИНАЛ] https://a3569457567-s70378.cdn.ngenix.net/filmbox/index.m3u8
              STATUS=FAIL_M3U8 speed=None
@@ -477,6 +609,18 @@
   [ПОТОКИ УЗЛА]
 ------------------------------------------------------------
 
+  [УЗЕЛ] s70378.cdn.ngenix.net
+  [NODE] STATUS=True time=0.7605109214782715
+
+  [ОРИГИНАЛ] https://a3569457567-s70378.cdn.ngenix.net/filmzone/index.m3u8
+             STATUS=FAIL_M3U8 speed=None
+
+  [АЛЬТЕРНАТИВА] https://cdn.ngenix.net/filmzone/index.m3u8
+                 STATUS=FAIL_M3U8 speed=None
+
+  [ПОТОКИ УЗЛА]
+------------------------------------------------------------
+
 [КАНАЛ] bazmoc
   [УЗЕЛ] s70378.cdn.ngenix.net
   [NODE] STATUS=False time=None
@@ -506,6 +650,18 @@
 
   [УЗЕЛ] s70378.cdn.ngenix.net
   [NODE] STATUS=True time=0.6804192066192627
+
+  [ОРИГИНАЛ] https://a3569457567-s70378.cdn.ngenix.net/bazmoc/index.m3u8
+             STATUS=FAIL_M3U8 speed=None
+
+  [АЛЬТЕРНАТИВА] https://cdn.ngenix.net/bazmoc/index.m3u8
+                 STATUS=FAIL_M3U8 speed=None
+
+  [ПОТОКИ УЗЛА]
+------------------------------------------------------------
+
+  [УЗЕЛ] s70378.cdn.ngenix.net
+  [NODE] STATUS=True time=0.8104407787322998
 
   [ОРИГИНАЛ] https://a3569457567-s70378.cdn.ngenix.net/bazmoc/index.m3u8
              STATUS=FAIL_M3U8 speed=None
@@ -553,6 +709,18 @@
   [ПОТОКИ УЗЛА]
 ------------------------------------------------------------
 
+  [УЗЕЛ] s70378.cdn.ngenix.net
+  [NODE] STATUS=True time=0.7904107570648193
+
+  [ОРИГИНАЛ] https://a3569457567-s70378.cdn.ngenix.net/flixsnip/index.m3u8
+             STATUS=FAIL_M3U8 speed=None
+
+  [АЛЬТЕРНАТИВА] https://cdn.ngenix.net/flixsnip/index.m3u8
+                 STATUS=FAIL_M3U8 speed=None
+
+  [ПОТОКИ УЗЛА]
+------------------------------------------------------------
+
 [КАНАЛ] illusion_pl
   [УЗЕЛ] s70378.cdn.ngenix.net
   [NODE] STATUS=False time=None
@@ -580,6 +748,18 @@
 
   [УЗЕЛ] s70378.cdn.ngenix.net
   [NODE] STATUS=True time=0.7715427875518799
+
+  [ОРИГИНАЛ] https://a3569457567-s70378.cdn.ngenix.net/illusion_pl/index.m3u8
+             STATUS=FAIL_M3U8 speed=None
+
+  [АЛЬТЕРНАТИВА] https://cdn.ngenix.net/illusion_pl/index.m3u8
+                 STATUS=FAIL_M3U8 speed=None
+
+  [ПОТОКИ УЗЛА]
+------------------------------------------------------------
+
+  [УЗЕЛ] s70378.cdn.ngenix.net
+  [NODE] STATUS=True time=0.766066312789917
 
   [ОРИГИНАЛ] https://a3569457567-s70378.cdn.ngenix.net/illusion_pl/index.m3u8
              STATUS=FAIL_M3U8 speed=None
@@ -630,6 +810,18 @@
   [ПОТОКИ УЗЛА]
 ------------------------------------------------------------
 
+  [УЗЕЛ] s70378.cdn.ngenix.net
+  [NODE] STATUS=True time=0.7599360942840576
+
+  [ОРИГИНАЛ] https://a3569457567-s70378.cdn.ngenix.net/amc/index.m3u8
+             STATUS=FAIL_M3U8 speed=None
+
+  [АЛЬТЕРНАТИВА] https://cdn.ngenix.net/amc/index.m3u8
+                 STATUS=FAIL_M3U8 speed=None
+
+  [ПОТОКИ УЗЛА]
+------------------------------------------------------------
+
 [КАНАЛ] ntv_serial
   [УЗЕЛ] s70378.cdn.ngenix.net
   [NODE] STATUS=False time=None
@@ -660,6 +852,18 @@
 
   [УЗЕЛ] s70378.cdn.ngenix.net
   [NODE] STATUS=True time=0.7567076683044434
+
+  [ОРИГИНАЛ] https://a3569457567-s70378.cdn.ngenix.net/ntv_serial/index.m3u8
+             STATUS=FAIL_M3U8 speed=None
+
+  [АЛЬТЕРНАТИВА] https://cdn.ngenix.net/ntv_serial/index.m3u8
+                 STATUS=FAIL_M3U8 speed=None
+
+  [ПОТОКИ УЗЛА]
+------------------------------------------------------------
+
+  [УЗЕЛ] s70378.cdn.ngenix.net
+  [NODE] STATUS=True time=0.7948524951934814
 
   [ОРИГИНАЛ] https://a3569457567-s70378.cdn.ngenix.net/ntv_serial/index.m3u8
              STATUS=FAIL_M3U8 speed=None
@@ -710,6 +914,18 @@
   [ПОТОКИ УЗЛА]
 ------------------------------------------------------------
 
+  [УЗЕЛ] s70378.cdn.ngenix.net
+  [NODE] STATUS=True time=0.7641079425811768
+
+  [ОРИГИНАЛ] https://a3569457567-s70378.cdn.ngenix.net/dom_kino/index.m3u8
+             STATUS=FAIL_M3U8 speed=None
+
+  [АЛЬТЕРНАТИВА] https://cdn.ngenix.net/dom_kino/index.m3u8
+                 STATUS=FAIL_M3U8 speed=None
+
+  [ПОТОКИ УЗЛА]
+------------------------------------------------------------
+
 [КАНАЛ] sony_sci_fi
   [УЗЕЛ] s70378.cdn.ngenix.net
   [NODE] STATUS=False time=None
@@ -740,6 +956,18 @@
 
   [УЗЕЛ] s70378.cdn.ngenix.net
   [NODE] STATUS=True time=0.7166645526885986
+
+  [ОРИГИНАЛ] https://a3569457567-s70378.cdn.ngenix.net/sony_sci_fi/index.m3u8
+             STATUS=FAIL_M3U8 speed=None
+
+  [АЛЬТЕРНАТИВА] https://cdn.ngenix.net/sony_sci_fi/index.m3u8
+                 STATUS=FAIL_M3U8 speed=None
+
+  [ПОТОКИ УЗЛА]
+------------------------------------------------------------
+
+  [УЗЕЛ] s70378.cdn.ngenix.net
+  [NODE] STATUS=True time=0.7891209125518799
 
   [ОРИГИНАЛ] https://a3569457567-s70378.cdn.ngenix.net/sony_sci_fi/index.m3u8
              STATUS=FAIL_M3U8 speed=None
@@ -790,6 +1018,18 @@
   [ПОТОКИ УЗЛА]
 ------------------------------------------------------------
 
+  [УЗЕЛ] s70378.cdn.ngenix.net
+  [NODE] STATUS=True time=0.7955605983734131
+
+  [ОРИГИНАЛ] https://a3569457567-s70378.cdn.ngenix.net/amedia_2/index.m3u8
+             STATUS=FAIL_M3U8 speed=None
+
+  [АЛЬТЕРНАТИВА] https://cdn.ngenix.net/amedia_2/index.m3u8
+                 STATUS=FAIL_M3U8 speed=None
+
+  [ПОТОКИ УЗЛА]
+------------------------------------------------------------
+
 [КАНАЛ] docubox
   [УЗЕЛ] s70378.cdn.ngenix.net
   [NODE] STATUS=False time=None
@@ -830,6 +1070,18 @@
   [ПОТОКИ УЗЛА]
 ------------------------------------------------------------
 
+  [УЗЕЛ] s70378.cdn.ngenix.net
+  [NODE] STATUS=True time=0.7306346893310547
+
+  [ОРИГИНАЛ] https://a3569457567-s70378.cdn.ngenix.net/docubox/index.m3u8
+             STATUS=FAIL_M3U8 speed=None
+
+  [АЛЬТЕРНАТИВА] https://cdn.ngenix.net/docubox/index.m3u8
+                 STATUS=FAIL_M3U8 speed=None
+
+  [ПОТОКИ УЗЛА]
+------------------------------------------------------------
+
 [КАНАЛ] curiosity_s
   [УЗЕЛ] s70378.cdn.ngenix.net
   [NODE] STATUS=False time=None
@@ -857,6 +1109,18 @@
 
   [УЗЕЛ] s70378.cdn.ngenix.net
   [NODE] STATUS=True time=0.6074333190917969
+
+  [ОРИГИНАЛ] https://a3569457567-s70378.cdn.ngenix.net/curiosity_s/index.m3u8
+             STATUS=FAIL_M3U8 speed=None
+
+  [АЛЬТЕРНАТИВА] https://cdn.ngenix.net/curiosity_s/index.m3u8
+                 STATUS=FAIL_M3U8 speed=None
+
+  [ПОТОКИ УЗЛА]
+------------------------------------------------------------
+
+  [УЗЕЛ] s70378.cdn.ngenix.net
+  [NODE] STATUS=True time=0.6852734088897705
 
   [ОРИГИНАЛ] https://a3569457567-s70378.cdn.ngenix.net/curiosity_s/index.m3u8
              STATUS=FAIL_M3U8 speed=None
@@ -907,6 +1171,18 @@
   [ПОТОКИ УЗЛА]
 ------------------------------------------------------------
 
+  [УЗЕЛ] s70378.cdn.ngenix.net
+  [NODE] STATUS=True time=0.7054393291473389
+
+  [ОРИГИНАЛ] https://a3569457567-s70378.cdn.ngenix.net/history/index.m3u8
+             STATUS=FAIL_M3U8 speed=None
+
+  [АЛЬТЕРНАТИВА] https://cdn.ngenix.net/history/index.m3u8
+                 STATUS=FAIL_M3U8 speed=None
+
+  [ПОТОКИ УЗЛА]
+------------------------------------------------------------
+
 [КАНАЛ] galaxy
   [УЗЕЛ] s70378.cdn.ngenix.net
   [NODE] STATUS=False time=None
@@ -937,6 +1213,18 @@
 
   [УЗЕЛ] s70378.cdn.ngenix.net
   [NODE] STATUS=True time=0.6298835277557373
+
+  [ОРИГИНАЛ] https://a3569457567-s70378.cdn.ngenix.net/galaxy/index.m3u8
+             STATUS=FAIL_M3U8 speed=None
+
+  [АЛЬТЕРНАТИВА] https://cdn.ngenix.net/galaxy/index.m3u8
+                 STATUS=FAIL_M3U8 speed=None
+
+  [ПОТОКИ УЗЛА]
+------------------------------------------------------------
+
+  [УЗЕЛ] s70378.cdn.ngenix.net
+  [NODE] STATUS=True time=0.7132277488708496
 
   [ОРИГИНАЛ] https://a3569457567-s70378.cdn.ngenix.net/galaxy/index.m3u8
              STATUS=FAIL_M3U8 speed=None
@@ -987,6 +1275,18 @@
   [ПОТОКИ УЗЛА]
 ------------------------------------------------------------
 
+  [УЗЕЛ] s70378.cdn.ngenix.net
+  [NODE] STATUS=True time=0.7037060260772705
+
+  [ОРИГИНАЛ] https://a3569457567-s70378.cdn.ngenix.net/zoopark/index.m3u8
+             STATUS=FAIL_M3U8 speed=None
+
+  [АЛЬТЕРНАТИВА] https://cdn.ngenix.net/zoopark/index.m3u8
+                 STATUS=FAIL_M3U8 speed=None
+
+  [ПОТОКИ УЗЛА]
+------------------------------------------------------------
+
 [КАНАЛ] ocean_tv
   [УЗЕЛ] s70378.cdn.ngenix.net
   [NODE] STATUS=False time=None
@@ -1017,6 +1317,18 @@
 
   [УЗЕЛ] s70378.cdn.ngenix.net
   [NODE] STATUS=True time=0.6314985752105713
+
+  [ОРИГИНАЛ] https://a3569457567-s70378.cdn.ngenix.net/ocean_tv/index.m3u8
+             STATUS=FAIL_M3U8 speed=None
+
+  [АЛЬТЕРНАТИВА] https://cdn.ngenix.net/ocean_tv/index.m3u8
+                 STATUS=FAIL_M3U8 speed=None
+
+  [ПОТОКИ УЗЛА]
+------------------------------------------------------------
+
+  [УЗЕЛ] s70378.cdn.ngenix.net
+  [NODE] STATUS=True time=0.6961989402770996
 
   [ОРИГИНАЛ] https://a3569457567-s70378.cdn.ngenix.net/ocean_tv/index.m3u8
              STATUS=FAIL_M3U8 speed=None
@@ -1067,6 +1379,18 @@
   [ПОТОКИ УЗЛА]
 ------------------------------------------------------------
 
+  [УЗЕЛ] s70378.cdn.ngenix.net
+  [NODE] STATUS=True time=0.7139136791229248
+
+  [ОРИГИНАЛ] https://a3569457567-s70378.cdn.ngenix.net/karusel/index.m3u8
+             STATUS=FAIL_M3U8 speed=None
+
+  [АЛЬТЕРНАТИВА] https://cdn.ngenix.net/karusel/index.m3u8
+                 STATUS=FAIL_M3U8 speed=None
+
+  [ПОТОКИ УЗЛА]
+------------------------------------------------------------
+
 [КАНАЛ] terra
   [УЗЕЛ] s70378.cdn.ngenix.net
   [NODE] STATUS=False time=None
@@ -1097,6 +1421,18 @@
 
   [УЗЕЛ] s70378.cdn.ngenix.net
   [NODE] STATUS=True time=0.6694183349609375
+
+  [ОРИГИНАЛ] https://a3569457567-s70378.cdn.ngenix.net/terra/index.m3u8
+             STATUS=FAIL_M3U8 speed=None
+
+  [АЛЬТЕРНАТИВА] https://cdn.ngenix.net/terra/index.m3u8
+                 STATUS=FAIL_M3U8 speed=None
+
+  [ПОТОКИ УЗЛА]
+------------------------------------------------------------
+
+  [УЗЕЛ] s70378.cdn.ngenix.net
+  [NODE] STATUS=True time=0.6863188743591309
 
   [ОРИГИНАЛ] https://a3569457567-s70378.cdn.ngenix.net/terra/index.m3u8
              STATUS=FAIL_M3U8 speed=None
@@ -1147,6 +1483,18 @@
   [ПОТОКИ УЗЛА]
 ------------------------------------------------------------
 
+  [УЗЕЛ] s70378.cdn.ngenix.net
+  [NODE] STATUS=True time=0.7203884124755859
+
+  [ОРИГИНАЛ] https://a3569457567-s70378.cdn.ngenix.net/kxl/index.m3u8
+             STATUS=FAIL_M3U8 speed=None
+
+  [АЛЬТЕРНАТИВА] https://cdn.ngenix.net/kxl/index.m3u8
+                 STATUS=FAIL_M3U8 speed=None
+
+  [ПОТОКИ УЗЛА]
+------------------------------------------------------------
+
 [КАНАЛ] nicktoons
   [УЗЕЛ] s70378.cdn.ngenix.net
   [NODE] STATUS=False time=None
@@ -1187,6 +1535,18 @@
   [ПОТОКИ УЗЛА]
 ------------------------------------------------------------
 
+  [УЗЕЛ] s70378.cdn.ngenix.net
+  [NODE] STATUS=True time=0.6859691143035889
+
+  [ОРИГИНАЛ] https://a3569457567-s70378.cdn.ngenix.net/nicktoons/index.m3u8
+             STATUS=FAIL_M3U8 speed=None
+
+  [АЛЬТЕРНАТИВА] https://cdn.ngenix.net/nicktoons/index.m3u8
+                 STATUS=FAIL_M3U8 speed=None
+
+  [ПОТОКИ УЗЛА]
+------------------------------------------------------------
+
 [КАНАЛ] trace_sport
   [УЗЕЛ] s70378.cdn.ngenix.net
   [NODE] STATUS=False time=None
@@ -1214,6 +1574,18 @@
 
   [УЗЕЛ] s70378.cdn.ngenix.net
   [NODE] STATUS=True time=0.6258149147033691
+
+  [ОРИГИНАЛ] https://a3569457567-s70378.cdn.ngenix.net/trace_sport/index.m3u8
+             STATUS=FAIL_M3U8 speed=None
+
+  [АЛЬТЕРНАТИВА] https://cdn.ngenix.net/trace_sport/index.m3u8
+                 STATUS=FAIL_M3U8 speed=None
+
+  [ПОТОКИ УЗЛА]
+------------------------------------------------------------
+
+  [УЗЕЛ] s70378.cdn.ngenix.net
+  [NODE] STATUS=True time=0.6938557624816895
 
   [ОРИГИНАЛ] https://a3569457567-s70378.cdn.ngenix.net/trace_sport/index.m3u8
              STATUS=FAIL_M3U8 speed=None
@@ -1264,6 +1636,18 @@
   [ПОТОКИ УЗЛА]
 ------------------------------------------------------------
 
+  [УЗЕЛ] s70378.cdn.ngenix.net
+  [NODE] STATUS=True time=0.7038593292236328
+
+  [ОРИГИНАЛ] https://a3569457567-s70378.cdn.ngenix.net/nickelodeon/index.m3u8
+             STATUS=FAIL_M3U8 speed=None
+
+  [АЛЬТЕРНАТИВА] https://cdn.ngenix.net/nickelodeon/index.m3u8
+                 STATUS=FAIL_M3U8 speed=None
+
+  [ПОТОКИ УЗЛА]
+------------------------------------------------------------
+
 [КАНАЛ] mezzo
   [УЗЕЛ] s70378.cdn.ngenix.net
   [NODE] STATUS=False time=None
@@ -1294,6 +1678,18 @@
 
   [УЗЕЛ] s70378.cdn.ngenix.net
   [NODE] STATUS=True time=0.5988011360168457
+
+  [ОРИГИНАЛ] https://a3569457567-s70378.cdn.ngenix.net/mezzo/index.m3u8
+             STATUS=FAIL_M3U8 speed=None
+
+  [АЛЬТЕРНАТИВА] https://cdn.ngenix.net/mezzo/index.m3u8
+                 STATUS=FAIL_M3U8 speed=None
+
+  [ПОТОКИ УЗЛА]
+------------------------------------------------------------
+
+  [УЗЕЛ] s70378.cdn.ngenix.net
+  [NODE] STATUS=True time=0.686497688293457
 
   [ОРИГИНАЛ] https://a3569457567-s70378.cdn.ngenix.net/mezzo/index.m3u8
              STATUS=FAIL_M3U8 speed=None
@@ -1344,6 +1740,18 @@
   [ПОТОКИ УЗЛА]
 ------------------------------------------------------------
 
+  [УЗЕЛ] s70378.cdn.ngenix.net
+  [NODE] STATUS=True time=0.7218315601348877
+
+  [ОРИГИНАЛ] https://a3569457567-s70378.cdn.ngenix.net/rtr_planeta/index.m3u8
+             STATUS=FAIL_M3U8 speed=None
+
+  [АЛЬТЕРНАТИВА] https://cdn.ngenix.net/rtr_planeta/index.m3u8
+                 STATUS=FAIL_M3U8 speed=None
+
+  [ПОТОКИ УЗЛА]
+------------------------------------------------------------
+
 [КАНАЛ] tnt_music
   [УЗЕЛ] s70378.cdn.ngenix.net
   [NODE] STATUS=False time=None
@@ -1374,6 +1782,18 @@
 
   [УЗЕЛ] s70378.cdn.ngenix.net
   [NODE] STATUS=True time=0.6076593399047852
+
+  [ОРИГИНАЛ] https://a3569457567-s70378.cdn.ngenix.net/tnt_music/index.m3u8
+             STATUS=FAIL_M3U8 speed=None
+
+  [АЛЬТЕРНАТИВА] https://cdn.ngenix.net/tnt_music/index.m3u8
+                 STATUS=FAIL_M3U8 speed=None
+
+  [ПОТОКИ УЗЛА]
+------------------------------------------------------------
+
+  [УЗЕЛ] s70378.cdn.ngenix.net
+  [NODE] STATUS=True time=0.6955487728118896
 
   [ОРИГИНАЛ] https://a3569457567-s70378.cdn.ngenix.net/tnt_music/index.m3u8
              STATUS=FAIL_M3U8 speed=None
@@ -1424,6 +1844,18 @@
   [ПОТОКИ УЗЛА]
 ------------------------------------------------------------
 
+  [УЗЕЛ] s70378.cdn.ngenix.net
+  [NODE] STATUS=True time=0.7094604969024658
+
+  [ОРИГИНАЛ] https://a3569457567-s70378.cdn.ngenix.net/ducktv/index.m3u8
+             STATUS=FAIL_M3U8 speed=None
+
+  [АЛЬТЕРНАТИВА] https://cdn.ngenix.net/ducktv/index.m3u8
+                 STATUS=FAIL_M3U8 speed=None
+
+  [ПОТОКИ УЗЛА]
+------------------------------------------------------------
+
 [КАНАЛ] gulli
   [УЗЕЛ] s70378.cdn.ngenix.net
   [NODE] STATUS=False time=None
@@ -1464,6 +1896,18 @@
   [ПОТОКИ УЗЛА]
 ------------------------------------------------------------
 
+  [УЗЕЛ] s70378.cdn.ngenix.net
+  [NODE] STATUS=True time=0.6663572788238525
+
+  [ОРИГИНАЛ] https://a3569457567-s70378.cdn.ngenix.net/gulli/index.m3u8
+             STATUS=FAIL_M3U8 speed=None
+
+  [АЛЬТЕРНАТИВА] https://cdn.ngenix.net/gulli/index.m3u8
+                 STATUS=FAIL_M3U8 speed=None
+
+  [ПОТОКИ УЗЛА]
+------------------------------------------------------------
+
 [КАНАЛ] match_plane
   [УЗЕЛ] s70378.cdn.ngenix.net
   [NODE] STATUS=False time=None
@@ -1491,6 +1935,18 @@
 
   [УЗЕЛ] s70378.cdn.ngenix.net
   [NODE] STATUS=True time=0.6456291675567627
+
+  [ОРИГИНАЛ] https://a3569457567-s70378.cdn.ngenix.net/match_plane/index.m3u8
+             STATUS=FAIL_M3U8 speed=None
+
+  [АЛЬТЕРНАТИВА] https://cdn.ngenix.net/match_plane/index.m3u8
+                 STATUS=FAIL_M3U8 speed=None
+
+  [ПОТОКИ УЗЛА]
+------------------------------------------------------------
+
+  [УЗЕЛ] s70378.cdn.ngenix.net
+  [NODE] STATUS=True time=0.7207353115081787
 
   [ОРИГИНАЛ] https://a3569457567-s70378.cdn.ngenix.net/match_plane/index.m3u8
              STATUS=FAIL_M3U8 speed=None
@@ -1541,6 +1997,18 @@
   [ПОТОКИ УЗЛА]
 ------------------------------------------------------------
 
+  [УЗЕЛ] s70378.cdn.ngenix.net
+  [NODE] STATUS=True time=0.6923520565032959
+
+  [ОРИГИНАЛ] https://a3569457567-s70378.cdn.ngenix.net/ntv_pravo/index.m3u8
+             STATUS=FAIL_M3U8 speed=None
+
+  [АЛЬТЕРНАТИВА] https://cdn.ngenix.net/ntv_pravo/index.m3u8
+                 STATUS=FAIL_M3U8 speed=None
+
+  [ПОТОКИ УЗЛА]
+------------------------------------------------------------
+
 [КАНАЛ] tiji
   [УЗЕЛ] s70378.cdn.ngenix.net
   [NODE] STATUS=False time=None
@@ -1571,6 +2039,18 @@
 
   [УЗЕЛ] s70378.cdn.ngenix.net
   [NODE] STATUS=True time=0.6575725078582764
+
+  [ОРИГИНАЛ] https://a3569457567-s70378.cdn.ngenix.net/tiji/index.m3u8
+             STATUS=FAIL_M3U8 speed=None
+
+  [АЛЬТЕРНАТИВА] https://cdn.ngenix.net/tiji/index.m3u8
+                 STATUS=FAIL_M3U8 speed=None
+
+  [ПОТОКИ УЗЛА]
+------------------------------------------------------------
+
+  [УЗЕЛ] s70378.cdn.ngenix.net
+  [NODE] STATUS=True time=0.6964390277862549
 
   [ОРИГИНАЛ] https://a3569457567-s70378.cdn.ngenix.net/tiji/index.m3u8
              STATUS=FAIL_M3U8 speed=None
@@ -1621,6 +2101,18 @@
   [ПОТОКИ УЗЛА]
 ------------------------------------------------------------
 
+  [УЗЕЛ] s70378.cdn.ngenix.net
+  [NODE] STATUS=True time=0.48722362518310547
+
+  [ОРИГИНАЛ] https://a3569457567-s70378.cdn.ngenix.net/rtvi/index.m3u8
+             STATUS=FAIL_M3U8 speed=None
+
+  [АЛЬТЕРНАТИВА] https://cdn.ngenix.net/rtvi/index.m3u8
+                 STATUS=FAIL_M3U8 speed=None
+
+  [ПОТОКИ УЗЛА]
+------------------------------------------------------------
+
 [КАНАЛ] mir
   [УЗЕЛ] s70378.cdn.ngenix.net
   [NODE] STATUS=False time=None
@@ -1651,6 +2143,18 @@
 
   [УЗЕЛ] s70378.cdn.ngenix.net
   [NODE] STATUS=True time=0.7507383823394775
+
+  [ОРИГИНАЛ] https://a3569457567-s70378.cdn.ngenix.net/mir/index.m3u8
+             STATUS=FAIL_M3U8 speed=None
+
+  [АЛЬТЕРНАТИВА] https://cdn.ngenix.net/mir/index.m3u8
+                 STATUS=FAIL_M3U8 speed=None
+
+  [ПОТОКИ УЗЛА]
+------------------------------------------------------------
+
+  [УЗЕЛ] s70378.cdn.ngenix.net
+  [NODE] STATUS=True time=0.6331870555877686
 
   [ОРИГИНАЛ] https://a3569457567-s70378.cdn.ngenix.net/mir/index.m3u8
              STATUS=FAIL_M3U8 speed=None
@@ -1701,6 +2205,18 @@
   [ПОТОКИ УЗЛА]
 ------------------------------------------------------------
 
+  [УЗЕЛ] s70378.cdn.ngenix.net
+  [NODE] STATUS=True time=0.469804048538208
+
+  [ОРИГИНАЛ] https://a3569457567-s70378.cdn.ngenix.net/ren_tv/index.m3u8
+             STATUS=FAIL_M3U8 speed=None
+
+  [АЛЬТЕРНАТИВА] https://cdn.ngenix.net/ren_tv/index.m3u8
+                 STATUS=FAIL_M3U8 speed=None
+
+  [ПОТОКИ УЗЛА]
+------------------------------------------------------------
+
 [КАНАЛ] rbc
   [УЗЕЛ] s70378.cdn.ngenix.net
   [NODE] STATUS=False time=None
@@ -1731,6 +2247,18 @@
 
   [УЗЕЛ] s70378.cdn.ngenix.net
   [NODE] STATUS=True time=0.6598455905914307
+
+  [ОРИГИНАЛ] https://a3569457567-s70378.cdn.ngenix.net/rbc/index.m3u8
+             STATUS=FAIL_M3U8 speed=None
+
+  [АЛЬТЕРНАТИВА] https://cdn.ngenix.net/rbc/index.m3u8
+                 STATUS=FAIL_M3U8 speed=None
+
+  [ПОТОКИ УЗЛА]
+------------------------------------------------------------
+
+  [УЗЕЛ] s70378.cdn.ngenix.net
+  [NODE] STATUS=True time=0.4765486717224121
 
   [ОРИГИНАЛ] https://a3569457567-s70378.cdn.ngenix.net/rbc/index.m3u8
              STATUS=FAIL_M3U8 speed=None
@@ -1781,6 +2309,18 @@
   [ПОТОКИ УЗЛА]
 ------------------------------------------------------------
 
+  [УЗЕЛ] s70378.cdn.ngenix.net
+  [NODE] STATUS=True time=0.49619054794311523
+
+  [ОРИГИНАЛ] https://a3569457567-s70378.cdn.ngenix.net/kvn_tv/index.m3u8
+             STATUS=FAIL_M3U8 speed=None
+
+  [АЛЬТЕРНАТИВА] https://cdn.ngenix.net/kvn_tv/index.m3u8
+                 STATUS=FAIL_M3U8 speed=None
+
+  [ПОТОКИ УЗЛА]
+------------------------------------------------------------
+
 [КАНАЛ] shant
   [УЗЕЛ] s70378.cdn.ngenix.net
   [NODE] STATUS=False time=None
@@ -1810,6 +2350,18 @@
 
   [УЗЕЛ] s70378.cdn.ngenix.net
   [NODE] STATUS=True time=0.5846958160400391
+
+  [ОРИГИНАЛ] https://a3569457567-s70378.cdn.ngenix.net/shant/index.m3u8
+             STATUS=FAIL_M3U8 speed=None
+
+  [АЛЬТЕРНАТИВА] https://cdn.ngenix.net/shant/index.m3u8
+                 STATUS=FAIL_M3U8 speed=None
+
+  [ПОТОКИ УЗЛА]
+------------------------------------------------------------
+
+  [УЗЕЛ] s70378.cdn.ngenix.net
+  [NODE] STATUS=True time=0.47748732566833496
 
   [ОРИГИНАЛ] https://a3569457567-s70378.cdn.ngenix.net/shant/index.m3u8
              STATUS=FAIL_M3U8 speed=None
@@ -1860,6 +2412,18 @@
   [ПОТОКИ УЗЛА]
 ------------------------------------------------------------
 
+  [УЗЕЛ] s70378.cdn.ngenix.net
+  [NODE] STATUS=True time=0.4652402400970459
+
+  [ОРИГИНАЛ] https://a3569457567-s70378.cdn.ngenix.net/tnt_4/index.m3u8
+             STATUS=FAIL_M3U8 speed=None
+
+  [АЛЬТЕРНАТИВА] https://cdn.ngenix.net/tnt_4/index.m3u8
+                 STATUS=FAIL_M3U8 speed=None
+
+  [ПОТОКИ УЗЛА]
+------------------------------------------------------------
+
 [КАНАЛ] h2
   [УЗЕЛ] s70378.cdn.ngenix.net
   [NODE] STATUS=False time=None
@@ -1890,6 +2454,18 @@
 
   [УЗЕЛ] s70378.cdn.ngenix.net
   [NODE] STATUS=True time=0.6655771732330322
+
+  [ОРИГИНАЛ] https://a3569457567-s70378.cdn.ngenix.net/h2/index.m3u8
+             STATUS=FAIL_M3U8 speed=None
+
+  [АЛЬТЕРНАТИВА] https://cdn.ngenix.net/h2/index.m3u8
+                 STATUS=FAIL_M3U8 speed=None
+
+  [ПОТОКИ УЗЛА]
+------------------------------------------------------------
+
+  [УЗЕЛ] s70378.cdn.ngenix.net
+  [NODE] STATUS=True time=0.46772217750549316
 
   [ОРИГИНАЛ] https://a3569457567-s70378.cdn.ngenix.net/h2/index.m3u8
              STATUS=FAIL_M3U8 speed=None
@@ -1940,6 +2516,18 @@
   [ПОТОКИ УЗЛА]
 ------------------------------------------------------------
 
+  [УЗЕЛ] s70378.cdn.ngenix.net
+  [NODE] STATUS=True time=0.5055510997772217
+
+  [ОРИГИНАЛ] https://a3569457567-s70378.cdn.ngenix.net/tv_3/index.m3u8
+             STATUS=FAIL_M3U8 speed=None
+
+  [АЛЬТЕРНАТИВА] https://cdn.ngenix.net/tv_3/index.m3u8
+                 STATUS=FAIL_M3U8 speed=None
+
+  [ПОТОКИ УЗЛА]
+------------------------------------------------------------
+
 [КАНАЛ] telecafe
   [УЗЕЛ] s70378.cdn.ngenix.net
   [NODE] STATUS=False time=None
@@ -1970,6 +2558,18 @@
 
   [УЗЕЛ] s70378.cdn.ngenix.net
   [NODE] STATUS=True time=0.6665959358215332
+
+  [ОРИГИНАЛ] https://a3569457567-s70378.cdn.ngenix.net/telecafe/index.m3u8
+             STATUS=FAIL_M3U8 speed=None
+
+  [АЛЬТЕРНАТИВА] https://cdn.ngenix.net/telecafe/index.m3u8
+                 STATUS=FAIL_M3U8 speed=None
+
+  [ПОТОКИ УЗЛА]
+------------------------------------------------------------
+
+  [УЗЕЛ] s70378.cdn.ngenix.net
+  [NODE] STATUS=True time=0.6160862445831299
 
   [ОРИГИНАЛ] https://a3569457567-s70378.cdn.ngenix.net/telecafe/index.m3u8
              STATUS=FAIL_M3U8 speed=None
@@ -2020,6 +2620,18 @@
   [ПОТОКИ УЗЛА]
 ------------------------------------------------------------
 
+  [УЗЕЛ] s70378.cdn.ngenix.net
+  [NODE] STATUS=True time=0.4711451530456543
+
+  [ОРИГИНАЛ] https://a3569457567-s70378.cdn.ngenix.net/zee_tv/index.m3u8
+             STATUS=FAIL_M3U8 speed=None
+
+  [АЛЬТЕРНАТИВА] https://cdn.ngenix.net/zee_tv/index.m3u8
+                 STATUS=FAIL_M3U8 speed=None
+
+  [ПОТОКИ УЗЛА]
+------------------------------------------------------------
+
 [КАНАЛ] h1
   [УЗЕЛ] s70378.cdn.ngenix.net
   [NODE] STATUS=False time=None
@@ -2049,6 +2661,18 @@
 
   [УЗЕЛ] s70378.cdn.ngenix.net
   [NODE] STATUS=True time=0.6220786571502686
+
+  [ОРИГИНАЛ] https://a3569457567-s70378.cdn.ngenix.net/h1/index.m3u8
+             STATUS=FAIL_M3U8 speed=None
+
+  [АЛЬТЕРНАТИВА] https://cdn.ngenix.net/h1/index.m3u8
+                 STATUS=FAIL_M3U8 speed=None
+
+  [ПОТОКИ УЗЛА]
+------------------------------------------------------------
+
+  [УЗЕЛ] s70378.cdn.ngenix.net
+  [NODE] STATUS=True time=0.4623837471008301
 
   [ОРИГИНАЛ] https://a3569457567-s70378.cdn.ngenix.net/h1/index.m3u8
              STATUS=FAIL_M3U8 speed=None
@@ -2099,6 +2723,18 @@
   [ПОТОКИ УЗЛА]
 ------------------------------------------------------------
 
+  [УЗЕЛ] s70378.cdn.ngenix.net
+  [NODE] STATUS=True time=0.4778931140899658
+
+  [ОРИГИНАЛ] https://a3569457567-s70378.cdn.ngenix.net/euronews/index.m3u8
+             STATUS=FAIL_M3U8 speed=None
+
+  [АЛЬТЕРНАТИВА] https://cdn.ngenix.net/euronews/index.m3u8
+                 STATUS=FAIL_M3U8 speed=None
+
+  [ПОТОКИ УЗЛА]
+------------------------------------------------------------
+
 [КАНАЛ] nostalgia
   [УЗЕЛ] s70378.cdn.ngenix.net
   [NODE] STATUS=False time=None
@@ -2129,6 +2765,18 @@
 
   [УЗЕЛ] s70378.cdn.ngenix.net
   [NODE] STATUS=True time=0.6719012260437012
+
+  [ОРИГИНАЛ] https://a3569457567-s70378.cdn.ngenix.net/nostalgia/index.m3u8
+             STATUS=FAIL_M3U8 speed=None
+
+  [АЛЬТЕРНАТИВА] https://cdn.ngenix.net/nostalgia/index.m3u8
+                 STATUS=FAIL_M3U8 speed=None
+
+  [ПОТОКИ УЗЛА]
+------------------------------------------------------------
+
+  [УЗЕЛ] s70378.cdn.ngenix.net
+  [NODE] STATUS=True time=0.45977139472961426
 
   [ОРИГИНАЛ] https://a3569457567-s70378.cdn.ngenix.net/nostalgia/index.m3u8
              STATUS=FAIL_M3U8 speed=None
@@ -2179,6 +2827,18 @@
   [ПОТОКИ УЗЛА]
 ------------------------------------------------------------
 
+  [УЗЕЛ] s70378.cdn.ngenix.net
+  [NODE] STATUS=True time=0.6718769073486328
+
+  [ОРИГИНАЛ] https://a3569457567-s70378.cdn.ngenix.net/kentron/index.m3u8
+             STATUS=FAIL_M3U8 speed=None
+
+  [АЛЬТЕРНАТИВА] https://cdn.ngenix.net/kentron/index.m3u8
+                 STATUS=FAIL_M3U8 speed=None
+
+  [ПОТОКИ УЗЛА]
+------------------------------------------------------------
+
 [КАНАЛ] playboy
   [УЗЕЛ] s70378.cdn.ngenix.net
   [NODE] STATUS=False time=None
@@ -2219,6 +2879,18 @@
   [ПОТОКИ УЗЛА]
 ------------------------------------------------------------
 
+  [УЗЕЛ] s70378.cdn.ngenix.net
+  [NODE] STATUS=True time=0.6573076248168945
+
+  [ОРИГИНАЛ] https://a3569457567-s70378.cdn.ngenix.net/playboy/index.m3u8
+             STATUS=FAIL_M3U8 speed=None
+
+  [АЛЬТЕРНАТИВА] https://cdn.ngenix.net/playboy/index.m3u8
+                 STATUS=FAIL_M3U8 speed=None
+
+  [ПОТОКИ УЗЛА]
+------------------------------------------------------------
+
 [КАНАЛ] atv
   [УЗЕЛ] s70378.cdn.ngenix.net
   [NODE] STATUS=False time=None
@@ -2248,6 +2920,18 @@
 
   [УЗЕЛ] s70378.cdn.ngenix.net
   [NODE] STATUS=True time=0.663841962814331
+
+  [ОРИГИНАЛ] https://a3569457567-s70378.cdn.ngenix.net/atv/index.m3u8
+             STATUS=FAIL_M3U8 speed=None
+
+  [АЛЬТЕРНАТИВА] https://cdn.ngenix.net/atv/index.m3u8
+                 STATUS=FAIL_M3U8 speed=None
+
+  [ПОТОКИ УЗЛА]
+------------------------------------------------------------
+
+  [УЗЕЛ] s70378.cdn.ngenix.net
+  [NODE] STATUS=True time=0.47611522674560547
 
   [ОРИГИНАЛ] https://a3569457567-s70378.cdn.ngenix.net/atv/index.m3u8
              STATUS=FAIL_M3U8 speed=None
@@ -2298,6 +2982,18 @@
   [ПОТОКИ УЗЛА]
 ------------------------------------------------------------
 
+  [УЗЕЛ] s70378.cdn.ngenix.net
+  [NODE] STATUS=True time=0.4593210220336914
+
+  [ОРИГИНАЛ] https://a3569457567-s70378.cdn.ngenix.net/dar21/index.m3u8
+             STATUS=FAIL_M3U8 speed=None
+
+  [АЛЬТЕРНАТИВА] https://cdn.ngenix.net/dar21/index.m3u8
+                 STATUS=FAIL_M3U8 speed=None
+
+  [ПОТОКИ УЗЛА]
+------------------------------------------------------------
+
 [КАНАЛ] erox
   [УЗЕЛ] s70378.cdn.ngenix.net
   [NODE] STATUS=False time=None
@@ -2328,6 +3024,18 @@
 
   [УЗЕЛ] s70378.cdn.ngenix.net
   [NODE] STATUS=True time=0.577089786529541
+
+  [ОРИГИНАЛ] https://a3569457567-s70378.cdn.ngenix.net/erox/index.m3u8
+             STATUS=FAIL_M3U8 speed=None
+
+  [АЛЬТЕРНАТИВА] https://cdn.ngenix.net/erox/index.m3u8
+                 STATUS=FAIL_M3U8 speed=None
+
+  [ПОТОКИ УЗЛА]
+------------------------------------------------------------
+
+  [УЗЕЛ] s70378.cdn.ngenix.net
+  [NODE] STATUS=True time=0.48555827140808105
 
   [ОРИГИНАЛ] https://a3569457567-s70378.cdn.ngenix.net/erox/index.m3u8
              STATUS=FAIL_M3U8 speed=None
